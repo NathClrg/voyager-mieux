@@ -422,12 +422,15 @@ html.is-paging .slide:not(.race):not(.sources)::after {
 }
 .partners__logo { display: block; width: auto; height: var(--logo-h, 56px); }
 .partners__logo--ademe { height: calc(var(--logo-h, 56px) * 1.15); }
-/* couverture : en haut à droite, sous le bouton Animations */
-.partners--cover { position: absolute; top: 4.2rem; right: var(--space-page); z-index: 3; }
+/* couverture : en haut à droite, sur la ligne du surtitre « Tourisme & climat »,
+   bord droit sur la marge de la page (comme le texte) */
+.partners--cover { --cover-top: clamp(4rem, 13vh, 9rem); --logo-h: 44px; position: absolute; top: calc(var(--cover-top) + 1rem); right: var(--space-page); z-index: 3; translate: 0 -50%; }
+@media (max-height: 560px) and (min-width: 48em) { .partners--cover { --cover-top: 2.5rem; --logo-h: 36px; } }
 /* fin : sous les sources */
 .partners--footer { margin-top: 1.5rem; --logo-h: 48px; }
 @media (max-width: 47.99em) {
   .partners { gap: 0.6rem; padding: 0.3rem 0.5rem; border-radius: 10px; box-shadow: 3px 3px 0 var(--color-black); }
-  .partners--cover { top: 1rem; right: 4.6rem; --logo-h: 32px; }
+  /* téléphone : sur la même ligne que le bouton Animations, centrés sur lui */
+  .partners--cover { top: 24.5px; right: 4.6rem; --logo-h: 24px; }
   .partners--footer { --logo-h: 40px; }
 }
