@@ -396,3 +396,14 @@ html.is-paging .slide:not(.race):not(.sources)::after {
 #de-loin .spot[data-draw^="lea"] { z-index: 3; }
 /* elle est retournée (miroir) : son téléphone vise le graphique */
 #de-loin .spot[data-draw^="lea"] { scale: -1 1; }
+
+/* Dormir : le disque jour / nuit qui tourne sous le décor quand on bouge le curseur des nuits */
+.skydial {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  z-index: 0;
+  translate: -50% 50%;   /* son centre est au milieu du bas de la diapositive */
+  pointer-events: none;
+}
+.skydial svg { display: block; width: 100%; height: 100%; }

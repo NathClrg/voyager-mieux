@@ -268,6 +268,12 @@ App.register("characters", () => {
     if (name === "offseason") {
       parts(svg, "leaf").forEach((el, i) => loops.push(gsap.fromTo(el, { y: -120, x: 0, rotation: 0 }, { y: 520, x: 60, rotation: 240, duration: 7 + i, delay: -i * 1.3, repeat: -1, ease: "none", transformOrigin: "50% 50%" })));
     }
+    if (name === "beach") {
+      // le voilier longe la côte puis revient, en tanguant sur les vagues
+      const boat = parts(svg, "boat");
+      loops.push(gsap.to(boat, { x: "+=260", duration: 11, yoyo: true, repeat: -1, ease: "sine.inOut" }));
+      loops.push(gsap.fromTo(boat, { rotation: -3 }, { rotation: 3, transformOrigin: "50% 100%", duration: 1.6, yoyo: true, repeat: -1, ease: "sine.inOut" }));
+    }
     if (name === "night") loops.push(gsap.to(parts(svg, "star"), { opacity: 0.25, duration: 0.9, stagger: { each: 0.3, repeat: -1, yoyo: true } }));
     return loops;
   }
