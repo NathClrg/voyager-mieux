@@ -1,0 +1,398 @@
+/* ==========================================================
+   Finitions : un seul système d'ombres et de bulles pour tout le site.
+   Chargé en dernier : il remplace les réglages épars des autres feuilles.
+
+   1. Lumière unique, en haut à gauche : toutes les ombres tombent en bas
+      à droite, à 45° (décalage x = y), en aplat, sans flou.
+      - interface (bulles, cartes, pastilles, graphiques) : ombre pleine, noire
+        (jaune sur les écrans noirs, pour rester visible) ;
+      - illustrations (décors, Léa, véhicules) : ombre noire à 35 %, posée au sol.
+      Trois tailles seulement : S (pastilles), M (bulles), L (cartes, illustrations).
+   2. Une seule bulle de texte : même contour, même rayon, mêmes marges,
+      bord aligné sur la colonne de texte, retours à la ligne équilibrés.
+   ========================================================== */
+
+:root {
+  --shadow-s: 3px;
+  --shadow-m: 5px;
+  --shadow-l: 7px;
+  --shadow-art: rgb(20 20 20 / 0.35);
+  --stroke: 2.5px;
+  --bubble-radius: 14px;
+}
+.slide--black { --bubble-shadow: var(--color-yellow); }
+
+/* ---------- 1. Ombres de l'interface ---------- */
+
+/* S : pastilles de source, info-bulles */
+.slide__source { border-width: 2px; box-shadow: var(--shadow-s) var(--shadow-s) 0 var(--bubble-shadow, var(--color-black)); }
+.chart-tip { box-shadow: var(--shadow-s) var(--shadow-s) 0 var(--color-black); }
+
+/* M : bulles de texte (voir 2.) */
+
+/* L : cartes et graphiques en carte */
+.slide:has(> .backdrop) .bars--compact,
+#de-loin .flow,
+.card {
+  border: var(--stroke) solid var(--color-black);
+  border-radius: 18px;
+  box-shadow: var(--shadow-l) var(--shadow-l) 0 var(--bubble-shadow, var(--color-black));
+}
+/* la carte de la nuit : fond noir, contour blanc pour se détacher du décor sombre */
+.slide--black .card { border-color: var(--color-white); }
+.pie__disc--d3 svg { filter: drop-shadow(var(--shadow-l) var(--shadow-l) 0 var(--color-black)); }
+
+/* cartes inclinées : l'ombre est portée par la liste, qui ne tourne pas ;
+   chaque carte peut pencher, son ombre garde la direction de la lumière */
+.tip { box-shadow: none; }
+.tips__list { filter: drop-shadow(var(--shadow-l) var(--shadow-l) 0 var(--bubble-shadow, var(--color-black))); }
+
+/* ---------- Ombres des illustrations : même direction, à 35 % ---------- */
+.backdrop svg > :is(path, g, circle[data-part="sun"]),
+.backdrop svg > rect:not([width="1600"]):not([data-part="wave"]),
+.spot > svg, .cover__lea > svg,
+.spot > .draw-lottie, .cover__lea > .draw-lottie {
+  filter: drop-shadow(var(--shadow-l) var(--shadow-l) 0 var(--shadow-art));
+}
+/* sol, mer, collines qui touchent les bords, plantes : pas d'ombre (rien ne les porte) */
+.backdrop svg > path[fill="none"],
+.backdrop svg > :is(path[d$="H0 Z"], path[d$="V900 H0 Z"], [width="1600"]),
+.backdrop svg > [data-part="grow"] { filter: none; }
+/* véhicules de la course et icônes du comparateur : posés sur la même lumière */
+.lane__vehicle > svg, .lane__vehicle > .draw-lottie,
+.tip__art > svg { filter: drop-shadow(var(--shadow-s) var(--shadow-s) 0 var(--shadow-art)); }
+
+/* ---------- 2. Bulles de texte ---------- */
+.cover .story,
+.slide:has(> .backdrop) .story,
+.slide:has(> .backdrop) .slide__text,
+.slide:has(> .backdrop) .panel__label {
+  width: fit-content;
+  max-width: min(36ch, 100%);
+  margin-left: 0;
+  padding: 0.45em 0.8em 0.5em;
+  border: var(--stroke) solid var(--color-black);
+  border-radius: var(--bubble-radius);
+  background: var(--color-white);
+  color: var(--color-black);
+  box-shadow: var(--shadow-m) var(--shadow-m) 0 var(--bubble-shadow, var(--color-black));
+  line-height: 1.3;
+  text-wrap: pretty;
+  box-decoration-break: slice;
+  -webkit-box-decoration-break: slice;
+}
+.slide--right:has(> .backdrop) :is(.story, .slide__text) { margin-right: 0; margin-left: auto; }
+.slide--center:has(> .backdrop) :is(.story, .slide__text),
+.slide--center .story { margin-right: auto; margin-left: auto; }
+/* la phrase d'histoire (« — Léa… ») et le texte d'appui : même bulle, poids différents */
+.slide:has(> .backdrop) .story, .cover .story { font-weight: 700; }
+.slide:has(> .backdrop) .slide__text { font-weight: 500; }
+
+@media screen and (max-width: 47.99em) {
+  :root { --shadow-m: 4px; --shadow-l: 5px; }
+  .tip { box-shadow: none; }
+}
+
+/* ==========================================================
+   Passe critique 1 : lisibilité, repères, fin de page
+   ========================================================== */
+/* le rail dit où l'on est : le nom de l'étape courante reste affiché */
+.rail__link[aria-current="true"]::before { opacity: 1; transform: translate(-50%, 0); }
+.rail__stop:first-child .rail__link[aria-current="true"]::before,
+.rail__stop:last-child .rail__link[aria-current="true"]::before { transform: none; }
+
+/* consigne au-dessus des destinations */
+.slide__hint { margin: 0 0 0.7rem; font-weight: 700; font-size: 1.05rem; }
+
+/* sources : texte lisible (≥ 14 px), pas de gris */
+.slide__source { font-size: 0.9rem; }
+.race__legend { color: #e6e6e6; font-size: 0.95rem; }
+
+/* fin : le bouton est un autocollant, au premier plan du paysage */
+#fin .cta {
+  position: relative;
+  z-index: 3;
+  border: var(--stroke) solid var(--color-black);
+  box-shadow: var(--shadow-m) var(--shadow-m) 0 var(--color-black);
+}
+/* sources : la page se termine juste après la fin, sans grand blanc */
+.sources { min-height: auto; justify-content: flex-start; padding-top: clamp(3rem, 9vh, 5.5rem); padding-bottom: calc(var(--rail-height) + 3rem); }
+/* ==========================================================
+   Passe critique 3
+   ========================================================== */
+/* Léa passe devant les autres illustrations posées (tente, arbres) */
+.spot[data-draw^="lea"] { z-index: 2; }
+/* les pastilles de source montent au-dessus de l'étiquette du rail */
+@media (min-width: 801px) { .slide__source:not(.slide__source--top) { bottom: 2.9rem; } }
+/* ==========================================================
+   Passe critique 4 : téléphone
+   ========================================================== */
+@media (max-width: 47.99em) {
+  /* le bouton Animations ne garde que son interrupteur : il ne cache plus les titres
+     (le mot reste lu par les lecteurs d'écran) */
+  .motion-toggle { padding: 0.45rem 0.55rem; }
+  .motion-toggle__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+/* ==========================================================
+   Passe critique 5 : invitation à défiler
+   ========================================================== */
+.cover__cue {
+  position: absolute;
+  bottom: calc(var(--rail-height) + 1.4rem);
+  left: 50%;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  border: var(--stroke) solid var(--color-black);
+  border-radius: 999px;
+  background: var(--color-white);
+  box-shadow: var(--shadow-s) var(--shadow-s) 0 var(--color-black);
+  color: var(--color-black);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  translate: -50% 0;
+}
+.cover__cue:focus-visible { outline: 3px solid var(--color-white); outline-offset: 4px; }
+.is-motion .cover__cue-arrow { display: inline-block; animation: cue 1.4s ease-in-out infinite; }
+@keyframes cue { 50% { transform: translateY(4px); } }
+@media (max-width: 47.99em) { .cover__cue { left: var(--space-page); translate: none; } }
+/* passe critique 6 : la carte de la nuit dit ce qu'il faut retenir */
+.card__note { max-width: 46ch; margin: 1rem 0 0; font-size: 0.98rem; font-weight: 600; line-height: 1.4; }
+
+/* passe critique 7 : la place de la pastille de source est réservée en bas de l'écran, elle ne recouvre plus le contenu */
+@media (min-width: 801px) { .slide:has(> .slide__source:not(.slide__source--top)) { padding-bottom: max(6.5rem, 13vh); } }
+
+/* passe critique 10 : sur téléphone, la conclusion de la course tient au-dessus des voies
+   (phrase et barre seulement ; le détail des 69 % reste lu par les lecteurs d'écran) */
+@media (max-width: 47.99em) {
+  .is-motion .race__outro { top: 3.4rem; }
+  .is-motion .race__outro .race__verdict { font-size: 1.25rem; line-height: 1.15; }
+  .is-motion .race__outro .slide__text { font-size: 0.85rem; line-height: 1.3; }
+  .is-motion .race__outro .split__legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .is-motion .split--race { margin-top: 0.4rem; }
+}
+/* ==========================================================
+   Graphiques D3, suite : nuits, bilan, part du trajet
+   Même grammaire que les autres : valeurs au bout des barres, piste discrète,
+   coins de 4 px, texte à la couleur de l'écran (--fg).
+   ========================================================== */
+.viz { display: block; width: 100%; overflow: visible; }
+.viz-name { fill: var(--fg); font: 600 15px var(--font); }
+.viz-value { fill: var(--fg); font: 800 19px var(--font); font-stretch: 85%; font-variant-numeric: tabular-nums; }
+.viz-value.is-over { fill: var(--color-red); }
+.viz-track { fill: color-mix(in srgb, var(--fg) 12%, transparent); }
+.viz-bar { stroke: none; }
+.viz-ref line { stroke: var(--color-red); stroke-width: 2.5px; stroke-dasharray: 5 4; }
+.viz-ref__label { fill: var(--color-red); font: 800 13px var(--font); letter-spacing: 0.02em; }
+.slide--black .viz-ref__label { fill: #ff8a73; }
+.slide--black .viz-ref line { stroke: #ff8a73; }
+.duel__label { fill: #141414; font: 700 13px var(--font); pointer-events: none; }
+.duel__gap path { fill: none; stroke: var(--fg); stroke-width: 2px; }
+.duel__gap text { fill: var(--fg); font: 800 16px var(--font); }
+.bars--duel { display: block; }
+.split__bar--d3 { display: block; overflow: visible; background: none; box-shadow: none; }
+.viz--breakdown { height: 100%; }
+/* ==========================================================
+   Défilement « Shorts » (js/modules/paging.js)
+   L'écran qu'on quitte recule (échelle), arrondit ses coins et s'assombrit,
+   piloté par --recede (0 → 1) ; la page derrière est sombre, comme une pile de cartes.
+   ========================================================== */
+html.is-paging, html.is-paging body { background: #0d0d0d; }
+html.is-paging .slide:not(.race):not(.sources) {
+  --recede: 0;
+  transform-origin: 50% 100%;
+  scale: calc(1 - var(--recede) * 0.1);
+  border-radius: calc(var(--recede) * 36px);
+  overflow: hidden;
+}
+html.is-paging .slide:not(.race):not(.sources)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  background: #0d0d0d;
+  opacity: calc(var(--recede) * 0.6);
+  pointer-events: none;
+}
+/* ---------- Ombres désactivées : ni ombres portées des bulles/cartes, ni ombres des illustrations ---------- */
+:root { --shadow-s: 0px; --shadow-m: 0px; --shadow-l: 0px; }
+.slide__source, .chart-tip, .card, .tip, .cover .story, .cover__cue, #fin .cta,
+.slide:has(> .backdrop) .panel__label, .slide:has(> .backdrop) .bars--compact,
+.total .pie__disc, #de-loin .flow { box-shadow: none !important; }
+.pie__disc--d3 svg, .tips__list, .tip__art > svg,
+.backdrop svg > *, .spot > svg, .cover__lea > svg,
+.spot > .draw-lottie, .cover__lea > .draw-lottie { filter: none !important; }
+
+/* ---------- Personnages : une main levée ou un objet qui dépasse du cadre ne doit pas être coupé ---------- */
+.spot > svg, .cover__lea > svg, .draw-lottie > svg { overflow: visible; }
+/* écran bas : l'invitation à défiler passe sous la bulle au lieu de la chevaucher */
+@media (max-height: 700px) and (min-width: 48em) {
+  .cover__cue { bottom: calc(var(--rail-height) + 0.8rem); left: var(--space-page); translate: none; }
+}
+@media (max-height: 560px) and (min-width: 48em) { .cover { padding-top: 2.5rem; } }
+
+/* ---------- Camembert : repères, part détachée, étiquette ---------- */
+.pie__ticks line { stroke: var(--color-black); stroke-width: 2.5px; stroke-linecap: round; }
+.pie__part { cursor: pointer; }
+.pie__tag { pointer-events: none; }
+.pie__tag rect { fill: var(--color-black); }
+.pie__tag text { fill: var(--color-white); font: 800 15px var(--font); letter-spacing: 0.02em; }
+.pie__leader { fill: none; stroke: var(--color-black); stroke-width: 2.5px; stroke-linejoin: round; stroke-linecap: round; }
+.pie__dot { fill: var(--color-black); }
+.pie__label { font-variant-numeric: tabular-nums; }
+
+/* ==========================================================
+   Dormir : le curseur des nuits en ciel étoilé
+   - piste nuit, remplie de jaune jusqu'à la lune ;
+   - la poignée est une lune ; une bulle « 7 nuits » la suit ;
+   - un repère par nuit, plus grand à chaque semaine (cliquable) ;
+   - quand l'hôtel dépasse l'aller en avion, la ligne avion s'allume.
+   ========================================================== */
+.range--nights { display: grid; gap: 0.4rem; }
+.range__field {
+  --thumb: 34px;
+  position: relative;
+  width: min(420px, 100%);
+  padding-top: 2.4rem;          /* place de la bulle */
+}
+.range--nights .range__input {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: var(--thumb);
+  margin: 0;
+  background: transparent;
+  cursor: grab;
+}
+.range--nights .range__input:active { cursor: grabbing; }
+/* piste : ciel bleu nuit semé de points, partie parcourue en jaune */
+.range--nights .range__input::-webkit-slider-runnable-track {
+  height: 14px;
+  border: 2.5px solid var(--color-white);
+  border-radius: 999px;
+  background:
+    linear-gradient(var(--color-yellow), var(--color-yellow)) 0 0 / calc(var(--pct) * 100%) 100% no-repeat,
+    radial-gradient(circle, rgb(255 255 255 / 0.55) 0 1px, transparent 1.5px) 0 50% / 14px 100%,
+    #1b2a8f;
+}
+.range--nights .range__input::-moz-range-track {
+  height: 9px;
+  border: 2.5px solid var(--color-white);
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgb(255 255 255 / 0.55) 0 1px, transparent 1.5px) 0 50% / 14px 100%,
+    #1b2a8f;
+}
+.range--nights .range__input::-moz-range-progress {
+  height: 9px;
+  border-radius: 999px;
+  background: var(--color-yellow);
+}
+/* poignée : une lune jaune cernée de noir */
+.range--nights .range__input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: var(--thumb);
+  height: var(--thumb);
+  margin-top: calc((14px - 5px - var(--thumb)) / 2);
+  border: 3px solid var(--color-black);
+  border-radius: 50%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='17' fill='%23ffd84d'/%3E%3Ccircle cx='23' cy='12' r='11' fill='%23ffb000' opacity='.35'/%3E%3Ccircle cx='11' cy='20' r='2.6' fill='%23e0a800'/%3E%3Ccircle cx='19' cy='25' r='1.8' fill='%23e0a800'/%3E%3Ccircle cx='21' cy='9' r='1.6' fill='%23e0a800'/%3E%3C/svg%3E") center / cover;
+  box-shadow: 0 0 0 0 rgb(255 216 77 / 0.6);
+  transition: transform 0.15s ease, box-shadow 0.25s ease;
+}
+.range--nights .range__input::-moz-range-thumb {
+  width: var(--thumb);
+  height: var(--thumb);
+  box-sizing: border-box;
+  border: 3px solid var(--color-black);
+  border-radius: 50%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='17' fill='%23ffd84d'/%3E%3Ccircle cx='23' cy='12' r='11' fill='%23ffb000' opacity='.35'/%3E%3Ccircle cx='11' cy='20' r='2.6' fill='%23e0a800'/%3E%3Ccircle cx='19' cy='25' r='1.8' fill='%23e0a800'/%3E%3Ccircle cx='21' cy='9' r='1.6' fill='%23e0a800'/%3E%3C/svg%3E") center / cover;
+}
+.range--nights .range__input:hover::-webkit-slider-thumb,
+.range--nights .range__input:active::-webkit-slider-thumb { transform: scale(1.12); box-shadow: 0 0 0 8px rgb(255 216 77 / 0.25); }
+.range--nights .range__input:focus-visible { outline: none; box-shadow: none; }
+.range--nights .range__input:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px var(--color-black), 0 0 0 6px var(--color-white); }
+.range--nights .range__input:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px var(--color-black), 0 0 0 6px var(--color-white); }
+
+/* bulle qui suit la lune */
+.range__bubble {
+  position: absolute;
+  top: 0;
+  left: calc(var(--thumb) / 2 + var(--pct) * (100% - var(--thumb)));
+  translate: -50% 0;
+  padding: 0.15rem 0.6rem 0.2rem;
+  border: 2.5px solid var(--color-black);
+  border-radius: 999px;
+  background: var(--color-white);
+  color: var(--color-black);
+  font: 800 0.95rem/1.2 var(--font);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.range__bubble::after {
+  /* la pointe de la bulle */
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -7px;
+  width: 10px;
+  height: 10px;
+  translate: -50% 0;
+  rotate: 45deg;
+  border-right: 2.5px solid var(--color-black);
+  border-bottom: 2.5px solid var(--color-black);
+  background: var(--color-white);
+}
+
+/* repères : un par nuit, plus grand à chaque semaine */
+.range__ticks { position: relative; height: 1.6rem; margin: 0.15rem calc(var(--thumb) / 2) 0; }
+.range__tick {
+  position: absolute;
+  top: 0;
+  left: calc(var(--i) * 100%);
+  width: 2px;
+  height: 6px;
+  translate: -50% 0;
+  border-radius: 1px;
+  background: rgb(255 255 255 / 0.45);
+  transition: background 0.2s, height 0.2s;
+}
+.range__tick.is-past { background: var(--color-yellow); }
+.range__tick--week { height: 10px; width: 3px; background: var(--color-white); cursor: pointer; }
+.range__tick--week span {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  translate: -50% 0;
+  color: var(--color-white);
+  font: 700 0.8rem var(--font);
+  white-space: nowrap;
+}
+.range__tick--week.is-current span { color: var(--color-yellow); }
+
+/* la ligne avion s'allume quand l'hôtel la dépasse */
+.viz-ref.is-crossed line { stroke-dasharray: none; stroke-width: 3.5px; }
+.is-motion .viz-ref.is-crossed { animation: ref-flash 0.6s ease-out 2; }
+@keyframes ref-flash { 50% { opacity: 0.25; } }
+.viz-ref__badge rect { fill: var(--color-red); }
+.viz-ref__badge text { fill: var(--color-white); font: 800 12px var(--font); }
+
+@media (prefers-reduced-motion: reduce) {
+  .range--nights .range__input::-webkit-slider-thumb { transition: none; }
+}
+
+/* « Hors saison » : l'appareil photo est bleu comme sa carte. Sur cette carte, le boîtier passe
+   au gris clair (l'objectif garde son bleu) pour se détacher du fond. */
+.tip--blue .tip__art path[fill="#344bff"] { fill: #e4e4e8; }
+.tip--blue .tip__art rect[fill="#2235bd"] { fill: #c4c4cc; }
+
+/* La plage : Léa passe devant la carte du graphique (sa tête était cachée dessous) */
+#de-loin .spot[data-draw^="lea"] { z-index: 3; }
+/* elle est retournée (miroir) : son téléphone vise le graphique */
+#de-loin .spot[data-draw^="lea"] { scale: -1 1; }

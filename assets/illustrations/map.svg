@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SAÉ 3.03 · map · exporté de dossier/elements-graphiques.ai (Louis) par VectorCraft, tools/export-ai.ps1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-4 -4 216 185" role="img" aria-hidden="true">
+  <g>
+    <g data-part="object">
+      <polygon points="0,50 69,32 138,51 208,31 208,157 138,177 69,158 0,177" fill="#fffeff"/>
+      <polygon points="69,32 138,51 138,177 69,158" fill="#bfede6"/>
+      <path d="M0 50 L69 32 L69 78 L30 106 L0 92 Z M138 132 L179 105 L208 114 L208 157 L138 177 Z" fill="#219e78"/>
+      <path d="M0 142.715 L69 109.715 L69 130.715 L0 163.715 Z M69 109.715 L138 121.715 L138 142.715 L69 130.715 Z M138 121.715 L208 68.715 L208 89.715 L138 142.715 Z" fill="#ffd451"/>
+      <path d="M26.236 139.641 L34.308 137.721 M47.454 133.775 L55.552 131.121 M69.646 128.677 L78.667 128.259 M92.607 130.216 L101.575 131.264 M115.541 132.488 L124.587 131.336 M136.734 127.355 L143.884 123.199 M154.134 116.215 L161.335 110.592" fill="none" stroke="#344bff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="23" cy="143" r="10" fill="#201c31"/>
+      <circle cx="23" cy="143" r="4" fill="#fffeff"/>
+      <path d="M166 96 C157 87 129 59 129 37 C129 16.565 145.565 0 166 0 C186.435 0 203 16.565 203 37 C203 59 175 87 166 96 Z" fill="#ff502f"/>
+      <circle cx="166" cy="37" r="16" fill="#fffeff"/>
+      <circle cx="166" cy="37" r="8" fill="#ffacbe"/>
+    </g>
+  </g>
+</svg>

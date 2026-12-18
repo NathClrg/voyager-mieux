@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Export web de design/illustrations/decors/village.ai -->
+<svg xmlns="http://www.w3.org/2000/svg" class="backdrop__svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <circle cx="1060" cy="230" r="56" fill="#ffd84d"/>
+    <g data-part="cloud" transform="translate(1240 200) scale(0.6)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ffffff"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ffffff"/><circle cx="24" cy="-24" r="42" fill="#ffffff"/>
+  </g><g data-part="cloud" transform="translate(700 300) scale(0.4)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ffffff"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ffffff"/><circle cx="24" cy="-24" r="42" fill="#ffffff"/>
+  </g><path data-part="bird" d="M866 240 Q873 232 880 240 Q887 232 894 240" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/><path data-part="bird" d="M908.8 222 Q914.4 215.6 920 222 Q925.6 215.6 931.2 222" fill="none" stroke="#141414" stroke-width="2.4000000000000004" stroke-linecap="round"/>
+    <path d="M0 600 Q340 480 700 560 T1600 520 V900 H0 Z" fill="#4cc795"/>
+    <path d="M1020 600 h90 l-30 40 h-90 Z" fill="#ffd84d"/><path d="M1110 600 h90 l-30 40 h-90 Z" fill="#a6ebcb"/><path d="M1200 600 h90 l-30 40 h-90 Z" fill="#ffe27a"/><path d="M1290 600 h90 l-30 40 h-90 Z" fill="#ffd84d"/><path d="M1380 600 h90 l-30 40 h-90 Z" fill="#a6ebcb"/><path d="M1050 640 h90 l-30 40 h-90 Z" fill="#a6ebcb"/><path d="M1140 640 h90 l-30 40 h-90 Z" fill="#ffd84d"/><path d="M1230 640 h90 l-30 40 h-90 Z" fill="#a6ebcb"/><path d="M1320 640 h90 l-30 40 h-90 Z" fill="#ffd84d"/>
+    <rect x="416" y="549.5" width="8" height="40.5" fill="#141414"/><circle cx="420" cy="534.2" r="28.8" fill="#7ee0b5"/><rect x="476" y="558.5" width="8" height="31.5" fill="#141414"/><circle cx="480" cy="546.6" r="22.400000000000002" fill="#7ee0b5"/><rect x="936" y="573" width="8" height="27" fill="#141414"/><circle cx="940" cy="562.8" r="19.2" fill="#7ee0b5"/>
+    <path d="M0 700 Q400 600 900 680 T1600 650 V900 H0 Z" fill="#7ee0b5"/>
+    <rect x="560" y="540" width="70" height="60" fill="#ffffff"/>
+    <path d="M552 540 L595 508.5 L638 540 Z" fill="#ff4b2b"/>
+    <rect x="586.6" y="570" width="16.8" height="30" fill="#2b44ff"/><rect x="650" y="540" width="56" height="50" fill="#ffd84d"/>
+    <path d="M642 540 L678 514.8 L714 540 Z" fill="#ff4b2b"/>
+    <rect x="671.28" y="565" width="13.44" height="25" fill="#2b44ff"/><rect x="730" y="544" width="64" height="56" fill="#ffffff"/>
+    <path d="M722 544 L762 515.2 L802 544 Z" fill="#2b44ff"/>
+    <rect x="754.32" y="572" width="15.36" height="28" fill="#2b44ff"/>
+    <rect x="830" y="470" width="34" height="130" fill="#ffffff"/><path d="M826 470 L847 420 L868 470 Z" fill="#ff4b2b"/>
+    <path d="M200 900 Q420 760 700 700" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+    <path d="M0 830 Q400 770 800 820 T1600 800 V860 Q1200 840 800 880 T0 880 Z" fill="#2b44ff"/>
+    <rect data-part="wave" x="120" y="830" width="50" height="4" rx="2" fill="#ffffff"/><rect data-part="wave" x="420" y="810" width="50" height="4" rx="2" fill="#ffffff"/><rect data-part="wave" x="720" y="830" width="50" height="4" rx="2" fill="#ffffff"/><rect data-part="wave" x="1020" y="810" width="50" height="4" rx="2" fill="#ffffff"/><rect data-part="wave" x="1320" y="830" width="50" height="4" rx="2" fill="#ffffff"/>
+    <g transform="translate(240 780)">
+      <circle cx="0" cy="0" r="38" fill="none" stroke="#141414" stroke-width="7"/>
+      <circle cx="120" cy="0" r="38" fill="none" stroke="#141414" stroke-width="7"/>
+      <path d="M0 0 L46 -60 L100 -60 L120 0 M46 -60 L60 0 L100 -60 M40 -74 H64 M100 -60 L96 -84 H116" fill="none" stroke="#ff4b2b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="84" y="-110" width="40" height="30" rx="6" fill="#ffd84d"/>
+    </g>
+    <path d="M412 760 L416 748 L420 760 L424 744 L428 760 Z" fill="#4cc795"/><path d="M992 700 L996 688 L1000 700 L1004 684 L1008 700 Z" fill="#4cc795"/><path d="M1292 690 L1296 678 L1300 690 L1304 674 L1308 690 Z" fill="#4cc795"/></svg>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Export web de design/illustrations/decors/crowd.ai -->
+<svg xmlns="http://www.w3.org/2000/svg" class="backdrop__svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <path d="M-80 700 V330 Q140 60 360 330 V700" fill="none" stroke="#ffe27a" stroke-width="40"/><path d="M360 700 V330 Q580 60 800 330 V700" fill="none" stroke="#ffe27a" stroke-width="40"/><path d="M800 700 V330 Q1020 60 1240 330 V700" fill="none" stroke="#ffe27a" stroke-width="40"/><path d="M1240 700 V330 Q1460 60 1680 330 V700" fill="none" stroke="#ffe27a" stroke-width="40"/>
+      <rect x="0" y="690" width="1600" height="20" fill="#ffe27a"/>
+      <g transform="translate(1270 420)">
+        <rect x="-8" y="-120" width="6" height="40" fill="#141414"/><rect x="232" y="-120" width="6" height="40" fill="#141414"/>
+        <rect x="-20" y="-84" width="270" height="200" rx="12" fill="#141414"/>
+        <text x="0" y="-52" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="20" fill="#ffffff">DÉPARTS</text>
+        <text x="0" y="-14" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="20" fill="#ffd84d">08:12</text><text x="70" y="-14" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="20" fill="#ffffff">MARSEILLE</text><text x="0" y="20" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="20" fill="#ffd84d">08:40</text><text x="70" y="20" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="20" fill="#ffffff">NICE</text><text x="0" y="54" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="20" fill="#ffd84d">09:05</text><text x="70" y="54" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="20" fill="#ffffff">BIARRITZ</text><text x="0" y="88" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="20" fill="#ffd84d">09:31</text><text x="70" y="88" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="20" fill="#ffffff">ANNECY</text>
+      </g>
+      <g transform="translate(250 420)">
+        <rect x="-3" y="-150" width="6" height="80" fill="#141414"/>
+        <circle cx="0" cy="-20" r="56" fill="#141414"/><circle cx="0" cy="-20" r="46" fill="#ffffff"/>
+        <path d="M0 -20 V-54 M0 -20 L22 -8" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <rect x="0" y="830" width="1600" height="70" fill="#ffffff"/>
+      <rect x="0" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="100" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="200" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="300" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="400" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="500" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="600" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="700" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="800" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="900" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="1000" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="1100" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="1200" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="1300" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="1400" y="830" width="4" height="70" fill="#d9d9d9"/><rect x="1500" y="830" width="4" height="70" fill="#d9d9d9"/>
+      <g data-part="person"><g transform="translate(40 860) scale(1.05)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#2b44ff"/>
+      <circle cx="0" cy="-102" r="13" fill="#c68a62"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(114 846) scale(1.17)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ff4b2b"/>
+      <circle cx="0" cy="-102" r="13" fill="#8d5a3b"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      <rect x="14" y="-36" width="20" height="30" rx="5" fill="#ffd84d"/><rect x="21" y="-44" width="6" height="9" rx="2" fill="none" stroke="#141414" stroke-width="2.5"/>
+    </g></g><g data-part="person"><g transform="translate(188 860) scale(1.29)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ffb3c7"/>
+      <circle cx="0" cy="-102" r="13" fill="#f0c4a0"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      <rect x="14" y="-36" width="20" height="30" rx="5" fill="#ff4b2b"/><rect x="21" y="-44" width="6" height="9" rx="2" fill="none" stroke="#141414" stroke-width="2.5"/>
+    </g></g><g data-part="person"><g transform="translate(238 846) scale(1.05)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#7ee0b5"/>
+      <circle cx="0" cy="-102" r="13" fill="#e0a47c"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(312 860) scale(1.17)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ffffff"/>
+      <circle cx="0" cy="-102" r="13" fill="#6b4430"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(386 846) scale(1.29)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#141414"/>
+      <circle cx="0" cy="-102" r="13" fill="#c68a62"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      <rect x="14" y="-36" width="20" height="30" rx="5" fill="#ffd84d"/><rect x="21" y="-44" width="6" height="9" rx="2" fill="none" stroke="#141414" stroke-width="2.5"/>
+    </g></g><g data-part="person"><g transform="translate(436 860) scale(1.05)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#2b44ff"/>
+      <circle cx="0" cy="-102" r="13" fill="#8d5a3b"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(510 846) scale(1.17)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ff4b2b"/>
+      <circle cx="0" cy="-102" r="13" fill="#f0c4a0"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      <rect x="14" y="-36" width="20" height="30" rx="5" fill="#ff4b2b"/><rect x="21" y="-44" width="6" height="9" rx="2" fill="none" stroke="#141414" stroke-width="2.5"/>
+    </g></g><g data-part="person"><g transform="translate(584 860) scale(1.29)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ffb3c7"/>
+      <circle cx="0" cy="-102" r="13" fill="#e0a47c"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(634 846) scale(1.05)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#7ee0b5"/>
+      <circle cx="0" cy="-102" r="13" fill="#6b4430"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      <rect x="14" y="-36" width="20" height="30" rx="5" fill="#ffd84d"/><rect x="21" y="-44" width="6" height="9" rx="2" fill="none" stroke="#141414" stroke-width="2.5"/>
+    </g></g><g data-part="person"><g transform="translate(708 860) scale(1.17)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ffffff"/>
+      <circle cx="0" cy="-102" r="13" fill="#c68a62"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(782 846) scale(1.29)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#141414"/>
+      <circle cx="0" cy="-102" r="13" fill="#8d5a3b"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(906 846) scale(1.17)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ff4b2b"/>
+      <circle cx="0" cy="-102" r="13" fill="#e0a47c"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      <rect x="14" y="-36" width="20" height="30" rx="5" fill="#ffd84d"/><rect x="21" y="-44" width="6" height="9" rx="2" fill="none" stroke="#141414" stroke-width="2.5"/>
+    </g></g><g data-part="person"><g transform="translate(980 860) scale(1.29)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ffb3c7"/>
+      <circle cx="0" cy="-102" r="13" fill="#6b4430"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(1030 846) scale(1.05)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#7ee0b5"/>
+      <circle cx="0" cy="-102" r="13" fill="#c68a62"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(1104 860) scale(1.17)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ffffff"/>
+      <circle cx="0" cy="-102" r="13" fill="#8d5a3b"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(1178 846) scale(1.29)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#141414"/>
+      <circle cx="0" cy="-102" r="13" fill="#f0c4a0"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      <rect x="14" y="-36" width="20" height="30" rx="5" fill="#ffd84d"/><rect x="21" y="-44" width="6" height="9" rx="2" fill="none" stroke="#141414" stroke-width="2.5"/>
+    </g></g><g data-part="person"><g transform="translate(1228 860) scale(1.05)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#2b44ff"/>
+      <circle cx="0" cy="-102" r="13" fill="#e0a47c"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(1302 846) scale(1.17)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ff4b2b"/>
+      <circle cx="0" cy="-102" r="13" fill="#6b4430"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(1376 860) scale(1.29)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ffb3c7"/>
+      <circle cx="0" cy="-102" r="13" fill="#c68a62"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g><g data-part="person"><g transform="translate(1426 846) scale(1.05)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#7ee0b5"/>
+      <circle cx="0" cy="-102" r="13" fill="#8d5a3b"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      <rect x="14" y="-36" width="20" height="30" rx="5" fill="#ffd84d"/><rect x="21" y="-44" width="6" height="9" rx="2" fill="none" stroke="#141414" stroke-width="2.5"/>
+    </g></g><g data-part="person"><g transform="translate(1500 860) scale(1.17)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ffffff"/>
+      <circle cx="0" cy="-102" r="13" fill="#f0c4a0"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      <rect x="14" y="-36" width="20" height="30" rx="5" fill="#ff4b2b"/><rect x="21" y="-44" width="6" height="9" rx="2" fill="none" stroke="#141414" stroke-width="2.5"/>
+    </g></g><g data-part="person"><g transform="translate(1574 846) scale(1.29)">
+      <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+      <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#141414"/>
+      <circle cx="0" cy="-102" r="13" fill="#e0a47c"/>
+      <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      
+    </g></g>
+      <g transform="translate(832 860) scale(1.3)">
+        <path d="M0 -128 C-18 -148 -18 -176 0 -176 C18 -176 18 -148 0 -128 Z" fill="#ff4b2b"/>
+        <circle cx="0" cy="-156" r="6" fill="#ffffff"/>
+        <rect x="-10" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+        <rect x="2" y="-44" width="8" height="44" rx="4" fill="#141414"/>
+        <rect x="-22" y="-86" width="14" height="40" rx="6" fill="#ff4b2b"/>
+        <rect x="-14" y="-88" width="28" height="50" rx="12" fill="#ffffff"/>
+        <rect x="-14" y="-80" width="28" height="5" fill="#2b44ff"/><rect x="-14" y="-67" width="28" height="5" fill="#2b44ff"/><rect x="-14" y="-54" width="28" height="5" fill="#2b44ff"/>
+        <circle cx="0" cy="-102" r="13" fill="#c68a62"/>
+        <circle cx="0" cy="-118" r="6" fill="#141414"/>
+        <path d="M-13 -102 Q-13 -117 0 -117 Q13 -117 13 -104 Q4 -110 -13 -102 Z" fill="#141414"/>
+      </g></svg>

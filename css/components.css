@@ -1,0 +1,657 @@
+/* ==========================================================
+   Composants BEM — design plat, palette « affiche de voyage »
+   ========================================================== */
+
+/* ---------- Couleurs : une par écran (diapositive ou panneau) ---------- */
+.slide--blue { --bg: var(--color-blue); --fg: var(--color-white); --mark: var(--color-yellow); }
+.slide--red { --bg: var(--color-red); --fg: var(--color-black); --mark: var(--color-white); }
+.slide--yellow { --bg: var(--color-yellow); --fg: var(--color-black); --mark: var(--color-blue); }
+.slide--pink { --bg: var(--color-pink); --fg: var(--color-black); --mark: var(--color-red); }
+.slide--mint { --bg: var(--color-mint); --fg: var(--color-black); --mark: var(--color-blue); }
+.slide--black { --bg: var(--color-black); --fg: var(--color-white); --mark: var(--color-yellow); }
+.slide--white { --bg: var(--color-white); --fg: var(--color-black); --mark: var(--color-red); }
+
+/* ---------- slide : un écran, une couleur, une idée ---------- */
+.slide {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100svh - var(--rail-height));
+  padding: 5rem var(--space-page) 4rem;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.slide__body { width: 100%; max-width: 1200px; }
+
+.slide__body--split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+}
+
+.slide__title {
+  max-width: 16ch;
+  margin: 0 0 2rem;
+  font: 800 clamp(2.3rem, 5.4vw, 4.6rem)/0.98 var(--font);
+  font-stretch: 80%;
+  letter-spacing: -0.02em;
+}
+
+.slide__text {
+  max-width: 32ch;
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+  line-height: 1.3;
+}
+
+.slide__note { margin-top: 1.5rem; font-size: 1rem; }
+
+.slide__source {
+  position: absolute;
+  right: var(--space-page);
+  bottom: 1.2rem;
+  left: var(--space-page);
+  font-size: 0.78rem;
+}
+
+.slide__art { width: 100%; max-width: 440px; justify-self: center; }
+.slide__art--lea { max-width: 260px; }
+
+/* Ligne de récit : ce que vit Léa */
+.story {
+  max-width: 36ch;
+  margin: 0 0 1.4rem;
+  font: 600 clamp(1.05rem, 1.7vw, 1.3rem)/1.3 var(--font);
+}
+
+.story::before { content: "— "; }
+
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 1.6rem;
+  font: 700 0.85rem var(--font);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.kicker__compass { width: 32px; height: 32px; }
+
+.mark { color: var(--mark); }
+.slide--white .mark { color: #d12f10; } /* rouge foncé pour le texte sur blanc : 4,9:1 */
+
+/* ---------- figure : le grand chiffre ---------- */
+.figure {
+  margin: 0 0 1rem;
+  font: 800 clamp(5.5rem, 19vw, 15rem)/0.85 var(--font);
+  font-stretch: 75%;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---------- split : bande 100 % ---------- */
+.split { max-width: 760px; margin: 3rem 0 0; }
+.split__bar { display: flex; gap: 6px; height: clamp(36px, 6vh, 56px); }
+.split__seg { flex: var(--value) 1 0; transform-origin: 0 50%; }
+.split__seg--red { background: var(--color-red); }
+.split__seg--yellow { background: var(--color-yellow); }
+.split__seg--pink { background: var(--color-pink); }
+.split__seg--grey { background: var(--color-grey); }
+.split__legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.8rem; margin-top: 1rem; font-size: 1rem; font-weight: 600; }
+.split__key { display: inline-flex; align-items: center; gap: 0.5rem; }
+.split__key::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--key); }
+.split__key--red { --key: var(--color-red); }
+.split__key--yellow { --key: var(--color-yellow); }
+.split__key--pink { --key: var(--color-pink); }
+.split__key--grey { --key: var(--color-grey); }
+
+/* ---------- pill / chip : boutons ---------- */
+.pill,
+.chip {
+  min-height: 44px;
+  padding: 0.55rem 1.3rem;
+  border: 2px solid currentcolor;
+  border-radius: var(--radius);
+  background: transparent;
+  color: inherit;
+  font: 700 1rem var(--font);
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.pill { margin-top: 2rem; }
+
+.pill:hover,
+.pill[aria-pressed="true"],
+.chip:hover,
+.chip[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: -0.5rem 0 3rem; padding: 0; list-style: none; }
+
+/* ---------- modes : trois chiffres et trois barres ---------- */
+.modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 4vw, 3rem); align-items: end; }
+.mode { display: flex; flex-direction: column; gap: 0.6rem; }
+.mode__value { font: 800 clamp(2.2rem, 5.5vw, 4.6rem)/1 var(--font); font-stretch: 80%; white-space: nowrap; }
+.mode__bar { position: relative; display: block; height: clamp(110px, 22vh, 220px); }
+.mode__fill { position: absolute; inset: auto 0 0; height: 0; }
+.mode__fill--mint { background: var(--color-mint); }
+.mode__fill--yellow { background: var(--color-yellow); }
+.mode__fill--red { background: var(--color-red); }
+.mode__name { font-weight: 700; }
+
+/* ---------- range : curseur ---------- */
+.range { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-bottom: 2rem; }
+.range__label { font-weight: 700; }
+.range__input { width: min(380px, 100%); height: 32px; accent-color: var(--color-yellow); cursor: pointer; }
+
+/* ---------- bars : barres horizontales ---------- */
+.bars { display: grid; gap: 0.6rem; max-width: 640px; }
+.bars--compact { margin-top: 2.5rem; }
+.bars__row { display: grid; grid-template-columns: 9.5rem 1fr 5.2rem; align-items: center; gap: 0.9rem; }
+.bars__row--ref { margin-top: 0.6rem; }
+.bars__name { font-size: 0.98rem; }
+.bars__track { height: 16px; background: color-mix(in srgb, currentcolor 14%, transparent); }
+.bars__fill { display: block; width: 0; height: 100%; transform-origin: 0 50%; }
+.bars__fill--mint { background: var(--color-mint); }
+.bars__fill--pink { background: var(--color-pink); }
+.bars__fill--yellow { background: var(--color-yellow); }
+.bars__fill--red { background: var(--color-red); }
+.bars__fill--black { background: var(--color-black); }
+.bars__fill--white { background: var(--color-white); }
+.bars__fill[data-js~="grow"] { width: var(--w); }
+.bars__value { font: 800 1.5rem var(--font); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* ---------- crowd (p5.js) ---------- */
+.crowd { width: 100%; max-width: 440px; margin: 0; justify-self: center; }
+.crowd__canvas { width: 100%; aspect-ratio: 1; }
+.crowd__canvas canvas { display: block; }
+
+/* ---------- flow : 3 % → 20 % ---------- */
+.flow { margin: 0; }
+.flow__svg { width: 100%; height: auto; max-height: 360px; }
+.flow__bar--terra,
+.flow__band--terra { fill: var(--color-red); }
+.flow__bar--soft { fill: var(--color-blue); }
+.flow__band--soft { fill: var(--color-blue); }
+.flow__particle--terra { fill: var(--color-black); }
+.flow__particle--soft { fill: var(--color-white); opacity: 0.7; }
+.flow__legend { display: flex; justify-content: space-between; margin-top: 0.6rem; font-size: 0.9rem; font-weight: 700; }
+
+/* ---------- lea / prop : illustrations plates ---------- */
+.lea { width: 100%; height: auto; overflow: visible; }
+.prop { width: 100%; height: auto; overflow: visible; }
+
+/* ---------- panel : diapositive avec illustration (mix BEM avec .slide) ---------- */
+.panel { overflow: hidden; }
+
+.panel__body { max-width: 760px; }
+
+.panel__title {
+  margin: 0 0 1.4rem;
+  font: 800 clamp(2.6rem, 7vw, 6rem)/0.95 var(--font);
+  font-stretch: 78%;
+  letter-spacing: -0.02em;
+}
+
+.panel__label { margin-bottom: 0.4rem; font: 700 1rem var(--font); letter-spacing: 0.12em; text-transform: uppercase; }
+
+.panel__word {
+  max-width: 11ch;
+  font: 800 clamp(3.4rem, 10vw, 9rem)/0.92 var(--font);
+  font-stretch: 75%;
+  letter-spacing: -0.03em;
+}
+
+.panel__num {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1.2rem;
+  border: 3px solid currentcolor;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  font-stretch: 100%;
+  letter-spacing: 0;
+}
+
+.panel__art { position: absolute; right: var(--space-page); bottom: 14vh; }
+.panel__art--plane { width: min(46vw, 560px); bottom: 42vh; }
+.panel__art--car { width: min(40vw, 460px); }
+.panel__art--train { width: min(50vw, 680px); }
+.panel__art--lea { width: min(22vw, 240px); }
+.panel__art--tent { width: min(36vw, 420px); }
+.panel__art--sign { width: min(26vw, 300px); }
+
+/* ---------- motion-toggle (WCAG 2.2.2) ---------- */
+.motion-toggle {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 36px;
+  padding: 0.35rem 0.85rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--color-black);
+  color: var(--color-white);
+  font: 700 0.75rem var(--font);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.motion-toggle__switch { position: relative; width: 26px; height: 15px; border: 1.5px solid currentcolor; border-radius: 8px; }
+
+.motion-toggle__switch::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentcolor;
+  transition: transform 0.2s;
+}
+
+.motion-toggle[aria-pressed="true"] .motion-toggle__switch::after { transform: translateX(11px); }
+
+/* ---------- rail : pastilles + valise Lottie ---------- */
+.rail {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 30;
+  height: var(--rail-height);
+  background: var(--color-white);
+  color: var(--color-black);
+  border-top: 2px solid var(--color-black);
+}
+
+.rail__track {
+  position: absolute;
+  right: 0;
+  bottom: 14px;
+  left: 0;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, var(--color-black) 0 6px, transparent 6px 12px);
+}
+
+.rail__stops { margin: 0; padding: 0; list-style: none; }
+.rail__stop { position: absolute; bottom: 4px; z-index: 3; transform: translateX(-50%); }
+.rail__stop:first-child { transform: none; }
+.rail__stop:last-child { transform: translateX(-100%); }
+
+/* le nom reste lu par les lecteurs d'écran ; seule la pastille est visible */
+.rail__link { display: grid; place-items: center; width: 24px; height: 24px; font-size: 0; }
+
+.rail__link::after {
+  content: "";
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--color-black);
+  border-radius: 50%;
+  background: var(--color-white);
+}
+
+.rail__link:hover::after,
+.rail__link[aria-current="true"]::after { background: var(--color-red); }
+
+.rail__walker {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  z-index: 2;
+  width: 32px;
+  height: 32px;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* ---------- pie : part d'un tout, en aplat ---------- */
+.pie { display: grid; justify-items: center; gap: 1.2rem; margin: 0; text-align: center; }
+
+.pie__disc {
+  position: relative;
+  width: clamp(200px, 28vw, 380px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(var(--color-black) 0 calc(var(--value) * 1%), var(--color-white) 0);
+}
+
+.pie__label { display: block; font: 800 clamp(2.4rem, 4vw, 3.4rem) var(--font); font-stretch: 80%; line-height: 1; }
+
+.pie__caption { max-width: 22ch; font-size: 1.1rem; font-weight: 600; }
+
+/* ---------- rail : nom de l'étape au survol et au focus ---------- */
+.rail__link { position: relative; }
+
+.rail__link::before {
+  content: attr(data-label);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius);
+  background: var(--color-black);
+  color: var(--color-white);
+  font: 700 0.75rem var(--font);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 4px);
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.rail__stop:first-child .rail__link::before { left: 0; transform: translate(0, 4px); }
+.rail__stop:last-child .rail__link::before { right: 0; left: auto; transform: translate(0, 4px); }
+
+.rail__link:hover::before,
+.rail__link:focus-visible::before { opacity: 1; transform: translate(-50%, 0); }
+
+.rail__stop:first-child .rail__link:hover::before,
+.rail__stop:first-child .rail__link:focus-visible::before,
+.rail__stop:last-child .rail__link:hover::before,
+.rail__stop:last-child .rail__link:focus-visible::before { transform: none; }
+
+/* ---------- backdrop : décor plein cadre ---------- */
+.slide { overflow: hidden; }
+.backdrop { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.backdrop__svg { display: block; width: 100%; height: 100%; }
+
+/* tout le contenu passe au-dessus du décor */
+.slide__body,
+.panel__body,
+.panel__word,
+.slide__note { position: relative; z-index: 2; }
+.slide__source { z-index: 2; }
+.slide__source--top { top: 1.4rem; bottom: auto; right: 14rem; }
+.slide__source { text-align: left; }
+
+/* ---------- spot : illustration placée sur le décor ---------- */
+.spot {
+  position: absolute;
+  top: var(--t, auto);
+  right: var(--r, auto);
+  bottom: var(--b, auto);
+  left: var(--l, auto);
+  z-index: 1;
+  width: var(--w);
+  pointer-events: none;
+}
+
+/* accessoires de Léa (fichier de Louis) : décor d'appoint, retirés sur petit écran pour laisser la place au texte */
+@media (max-width: 47.99em) {
+  .spot--prop { display: none; }
+}
+
+/* ---------- compositions : chaque écran a sa mise en page ---------- */
+.slide--top { justify-content: flex-start; padding-top: clamp(4rem, 12vh, 9rem); }
+.slide--bottom { justify-content: flex-end; padding-bottom: clamp(4rem, 12vh, 8rem); }
+
+.slide--center { align-items: center; text-align: center; }
+.slide--center .story,
+.slide--center .slide__text,
+.slide--center .slide__title { margin-right: auto; margin-left: auto; }
+
+.slide--right { align-items: flex-end; text-align: right; }
+.slide--right .story,
+.slide--right .slide__text { margin-left: auto; }
+.slide--right .bars { margin-left: auto; text-align: left; }
+.slide--right .panel__num { margin-left: auto; }
+.slide--center .panel__num { margin-right: auto; margin-left: auto; }
+
+.slide__body--narrow { max-width: 560px; }
+.slide__body--flip > :first-child { order: 2; }
+.panel__body--wide { max-width: 1000px; }
+.slide--center .split { margin-right: auto; margin-left: auto; }
+.slide--center .split__legend { justify-content: center; }
+
+.figure--xl { font-size: clamp(7rem, 26vw, 22rem); }
+
+/* le total : chiffre et camembert côte à côte */
+.total { display: flex; align-items: center; justify-content: center; gap: clamp(1.5rem, 4vw, 4rem); }
+.total .pie__disc { width: clamp(110px, 12vw, 180px); }
+.total .pie { gap: 0.6rem; }
+.total .pie__caption { max-width: 14ch; font-size: 1rem; }
+.total .pie__label { font-size: clamp(1.8rem, 3vw, 2.6rem); }
+
+/* carte : regroupe une interaction posée sur un décor */
+.card {
+  max-width: 520px;
+  padding: 1.4rem 1.6rem;
+  border-radius: 24px;
+  background: var(--color-black);
+}
+.card .bars { margin-top: 1.4rem; }
+
+/* ---------- Lisibilité : petits textes plus grands, plus gras,
+   et posés sur un aplat de la couleur de l'écran quand il y a un décor ---------- */
+.story { font-weight: 700; font-size: clamp(1.12rem, 1.8vw, 1.4rem); }
+.slide__text { font-weight: 500; }
+.panel__label { font-size: 1.05rem; font-weight: 800; }
+.bars__name { font-size: 1rem; font-weight: 600; }
+.range__label { font-size: 1.05rem; }
+.split__legend { font-size: 1.05rem; }
+.flow__legend { font-size: 1rem; }
+
+.slide__source {
+  right: auto;
+  width: fit-content;
+  max-width: calc(100% - 2 * var(--space-page));
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius);
+  color: var(--color-black);
+  background: var(--color-white);
+  border: 2px solid var(--color-black);
+  box-shadow: 3px 3px 0 var(--bubble-shadow, var(--color-black));
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.slide__source--top { right: auto; max-width: min(60ch, calc(100% - 2 * var(--space-page) - 12rem)); }
+
+/* sur un décor, les lignes de texte sont des bulles : blanc, texte noir, contour et ombre pleine */
+.slide:has(> .backdrop) .story,
+.slide:has(> .backdrop) .slide__text,
+.slide:has(> .backdrop) .panel__label {
+  width: fit-content;
+  padding: 0.3em 0.65em 0.35em;
+  margin-left: -0.45em;
+  border-radius: 12px;
+  color: var(--color-black);
+  background: var(--color-white);
+  border: 2.5px solid var(--color-black);
+  box-shadow: 4px 4px 0 var(--bubble-shadow, var(--color-black));
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.slide--right:has(> .backdrop) .story,
+.slide--right:has(> .backdrop) .slide__text { margin-right: -0.45em; margin-left: auto; }
+.slide--center:has(> .backdrop) .story,
+.slide--center:has(> .backdrop) .slide__text { margin-right: auto; margin-left: auto; }
+.slide:has(> .backdrop) .slide__title { text-wrap: balance; }
+
+/* ---------- Tailles d'affichage plafonnées par la hauteur d'écran :
+   sur un écran bas (portable 720 px), les grands titres ne descendent
+   plus dans les décors ---------- */
+.figure { font-size: clamp(4.6rem, min(19vw, 30vh), 15rem); }
+.figure--xl { font-size: clamp(6rem, min(26vw, 42vh), 22rem); }
+.slide__title { font-size: clamp(2.1rem, min(5.4vw, 8.2vh), 4.6rem); }
+.panel__title { font-size: clamp(2.3rem, min(7vw, 10vh), 6rem); }
+.panel__word { font-size: clamp(3rem, min(10vw, 15vh), 9rem); }
+
+.slide__body--medium { max-width: 760px; }
+.slide__body--medium .slide__title { max-width: 20ch; }
+
+/* barres posées sur un décor : même bulle que le texte */
+.slide:has(> .backdrop) .bars--compact {
+  max-width: 560px;
+  padding: 0.8rem 1rem;
+  border-radius: 16px;
+  --fg: var(--color-black);
+  --bg: var(--color-white);
+  color: var(--color-black);
+  background: var(--color-white);
+  border: 2.5px solid var(--color-black);
+  box-shadow: 5px 5px 0 var(--bubble-shadow, var(--color-black));
+}
+
+/* ---------- Bouton Animations : contour blanc pour rester visible sur les écrans noirs,
+   focus en double anneau (noir + blanc) visible sur toutes les couleurs ---------- */
+.motion-toggle { box-shadow: 0 0 0 2px var(--color-white); }
+.motion-toggle:focus-visible,
+.rail__link:focus-visible { outline: 3px solid var(--color-black); outline-offset: 2px; box-shadow: 0 0 0 2px var(--color-white), 0 0 0 7px var(--color-white); }
+
+/* focus des contrôles posés sur un décor : anneau à la couleur du texte + halo du fond */
+.chip:focus-visible,
+.pill:focus-visible,
+.range__input:focus-visible,
+.ending a:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; box-shadow: 0 0 0 9px var(--bg); }
+
+/* icônes de véhicule sous chaque barre du comparateur */
+.mode__name { display: flex; align-items: center; gap: 0.8rem; font-size: 1.05rem; }
+.mode__icon { display: block; width: clamp(76px, 9vw, 130px); padding: 0.35rem 0.6rem; border-radius: 12px; background: var(--color-yellow); }
+.mode__icon svg { display: block; }
+
+/* ---------- bars--duel : deux étés comparés (le bilan) ---------- */
+.bars--duel { margin: 0.4rem auto 1.6rem; text-align: left; }
+.bars--duel .bars__row { grid-template-columns: 1fr 6rem; row-gap: 0.3rem; }
+.bars--duel .bars__name { grid-column: 1 / -1; font-weight: 700; }
+.bars--duel .bars__track { height: 22px; }
+.bars--duel .bars__row + .bars__row { margin-top: 0.6rem; }
+
+/* ==========================================================
+   Contrastes (WCAG 1.4.3 texte, 1.4.11 éléments graphiques ≥ 3:1)
+   ========================================================== */
+
+/* barres : un contour à la couleur du texte de l'écran, pour que chaque barre se détache
+   du fond quelle que soit sa couleur (rouge sur menthe, blanc sur menthe…) */
+.bars__track { background: color-mix(in srgb, var(--fg) 10%, var(--bg)); box-shadow: inset 0 0 0 1.5px var(--fg); }
+.bars__fill { box-shadow: inset 0 0 0 2px var(--fg); }
+.bars__fill--white { background: var(--color-white); }
+
+/* comparateur : barres cernées de blanc sur le fond bleu (le rouge seul n'y fait que 2,2:1) */
+.mode__fill { box-shadow: inset 0 0 0 3px var(--fg); }
+.mode__fill--mint { min-height: 6px; }
+
+/* icônes des véhicules : pastille noire, sur laquelle le train et l'avion blancs ressortent */
+.mode__icon { background: var(--color-black); box-shadow: 0 0 0 2px var(--fg); }
+
+/* flux visiteurs / émissions : un filet blanc sépare la bande rouge de la bande bleue */
+.flow__band--terra, .flow__bar--terra { stroke: var(--color-white); stroke-width: 5; paint-order: stroke; }
+
+/* bouton Animations : noir cerclé de blanc, plus épais (lisible sur bleu, rouge et noir) */
+.motion-toggle { box-shadow: 0 0 0 3px var(--color-white), 0 0 0 4.5px var(--color-black); }
+/* sur les écrans noirs, l'ombre des bulles passe au jaune pour rester visible */
+.slide--black { --bubble-shadow: var(--color-yellow); }
+
+/* ==========================================================
+   Finitions (17/12) : graphiques alignés et au style « autocollant » du site
+   (contour noir, ombre pleine décalée), comme les bulles et les cartes
+   ========================================================== */
+
+/* comparateur : icônes de même hauteur, donc barres sur une même ligne de sol */
+.mode__icon { display: flex; align-items: center; justify-content: center; height: clamp(46px, 5vw, 66px); }
+.mode__icon svg { width: 100%; height: 100%; }
+.mode__bar { border-bottom: 3px solid var(--fg); }
+.mode__value { font-variant-numeric: tabular-nums; }
+
+/* le total : camembert cerné, part en rouge, et de l'air avant la phrase qui suit */
+.total { margin-bottom: clamp(1rem, 3vh, 2.2rem); }
+.total .pie__disc {
+  width: clamp(140px, 13vw, 196px);
+  border: 3px solid var(--color-black);
+  box-shadow: 6px 6px 0 var(--color-black);
+  background: conic-gradient(var(--color-red) 0 calc(var(--value) * 1%), var(--color-white) 0);
+}
+.total .pie__disc::after {
+  /* filet noir entre la part et le reste */
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(var(--color-black) 0 0.6%, transparent 0 calc(var(--value) * 1% - 0.3%), var(--color-black) 0 calc(var(--value) * 1% + 0.3%), transparent 0);
+  mask: radial-gradient(circle, transparent 0 1px, #000 1px);
+}
+
+/* visiteurs / émissions : le graphique devient une carte, ses deux chiffres dans la légende */
+#de-loin .flow {
+  padding: clamp(0.9rem, 1.6vw, 1.3rem);
+  border: 3px solid var(--color-black);
+  border-radius: 20px;
+  background: var(--color-white);
+  box-shadow: 6px 6px 0 var(--color-black);
+}
+#de-loin .flow__svg { display: block; border-radius: 6px; }
+#de-loin .flow__legend { align-items: baseline; margin-top: 0.8rem; color: var(--color-black); }
+.flow__legend b { display: block; font: 800 clamp(1.6rem, 2.6vw, 2.2rem)/1 var(--font); font-stretch: 80%; color: #d93a1d; }
+.flow__legend span:last-child { text-align: right; }
+/* ==========================================================
+   Graphiques D3 (d3.js v7) : comparateur, flux, camembert, info-bulle
+   Même langage que le reste du site : aplats, contour noir ou blanc, ombre pleine.
+   ========================================================== */
+
+/* info-bulle commune (js/d3/chart-tip.js) */
+.chart-tip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  max-width: 270px;
+  padding: 0.55rem 0.75rem;
+  border: 2.5px solid var(--color-black);
+  border-radius: 12px;
+  background: var(--color-white);
+  box-shadow: 4px 4px 0 var(--color-black);
+  color: var(--color-black);
+  font: 500 0.9rem/1.35 var(--font);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.chart-tip.is-visible { opacity: 1; }
+.chart-tip strong { display: block; font-weight: 800; }
+.chart-tip span { display: block; }
+
+/* comparateur : barres D3 au-dessus de la rangée d'icônes (même grille) */
+.modes { display: block; }
+.modes__chart { display: block; width: 100%; height: clamp(220px, 36vh, 340px); overflow: visible; }
+.modes__names { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 4vw, 3rem); margin-top: 0.9rem; }
+.chart__bar { stroke: var(--fg); stroke-width: 3px; paint-order: stroke; }
+.chart__value { fill: var(--fg); font: 800 clamp(1.9rem, 4.6vw, 3.9rem) var(--font); font-stretch: 80%; font-variant-numeric: tabular-nums; }
+.chart__grid line { stroke: var(--fg); stroke-opacity: 0.28; stroke-dasharray: 2 5; }
+.chart__grid text { fill: var(--fg); font: 600 0.8rem var(--font); opacity: 0.85; }
+.chart__grid .chart__base { stroke-opacity: 1; stroke-dasharray: none; stroke-width: 3px; }
+@media (max-width: 47.99em) { .modes__names { gap: 0.8rem; } }
+
+/* camembert D3 */
+.pie__disc--d3,
+.total .pie__disc.pie__disc--d3 { border: 0; border-radius: 0; background: none; box-shadow: none; }
+.pie__disc--d3::after { display: none; }
+.pie__disc--d3 svg { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(6px 6px 0 var(--color-black)); }
+.pie__base, .pie__slice--rest { fill: var(--color-white); }
+.pie__slice--part { fill: var(--color-red); }
+.pie__slice { stroke: var(--color-black); stroke-width: 2.5px; stroke-linejoin: round; }
+.pie__ring { fill: none; stroke: var(--color-black); stroke-width: 3px; pointer-events: none; }
+
+/* flux D3 */
+.flow__band { opacity: 0.92; transition: opacity 0.15s; }
+.flow__band:hover { opacity: 1; }
+.flow__title { fill: var(--color-black); font: 700 17px var(--font); }
+.flow__pct { font: 800 30px var(--font); font-stretch: 80%; }
+.flow__pill { fill: var(--color-white); stroke: var(--color-black); stroke-width: 2.5px; }
+#de-loin .flow__legend { justify-content: flex-start; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-size: 0.95rem; }
+.flow__key { display: inline-flex; align-items: center; gap: 0.5rem; text-align: left !important; }
+.flow__swatch { display: inline-block; width: 16px; height: 16px; border: 2px solid var(--color-black); border-radius: 4px; }
+.flow__swatch--far { background: var(--color-red); }
+.flow__swatch--near { background: var(--color-blue); }

@@ -1,0 +1,23 @@
+/* ==========================================================
+   Design tokens — « Voyager mieux, pas moins »
+   Design plat, palette « affiche de voyage » : aplats francs.
+   Contrastes WCAG 2.1 AA (RGAA 4) notés pour chaque couple texte / fond.
+   ========================================================== */
+:root {
+  --color-blue: #2b44ff;    /* texte blanc : 6,2:1 */
+  --color-red: #ff4b2b;     /* texte noir : 5,5:1 */
+  --color-yellow: #ffd84d;  /* texte noir : 12,4:1 */
+  --color-pink: #ffb3c7;    /* texte noir : 10:1 */
+  --color-mint: #7ee0b5;    /* texte noir : 10,7:1 */
+  --color-black: #141414;   /* texte blanc : 18,4:1 */
+  --color-white: #ffffff;   /* texte noir : 18,4:1 */
+  --color-grey: #d9d9d9;    /* surfaces uniquement */
+
+  /* Typographie : une seule famille, Bricolage Grotesque (variable) */
+  --font: "Bricolage Grotesque", system-ui, sans-serif;
+
+  /* Mise en page */
+  --space-page: clamp(1.5rem, 7vw, 7rem);
+  --rail-height: 44px;
+  --radius: 999px;
+}

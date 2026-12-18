@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Export web de design/illustrations/decors/sky.ai -->
+<svg xmlns="http://www.w3.org/2000/svg" class="backdrop__svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <g data-part="cloud" transform="translate(1180 170) scale(1.1)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ffffff"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ffffff"/><circle cx="24" cy="-24" r="42" fill="#ffffff"/>
+  </g><g data-part="cloud" transform="translate(320 120) scale(0.6)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ffffff"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ffffff"/><circle cx="24" cy="-24" r="42" fill="#ffffff"/>
+  </g><g data-part="cloud" transform="translate(1500 420) scale(0.7)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ffffff"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ffffff"/><circle cx="24" cy="-24" r="42" fill="#ffffff"/>
+  </g><g data-part="cloud" transform="translate(700 300) scale(0.45)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ff7a5e"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ff7a5e"/><circle cx="24" cy="-24" r="42" fill="#ff7a5e"/>
+  </g>
+    <path data-part="bird" d="M887.4 120 Q893.7 112.8 900 120 Q906.3 112.8 912.6 120" fill="none" stroke="#141414" stroke-width="2.7" stroke-linecap="round"/><path data-part="bird" d="M930.2 100 Q935.1 94.4 940 100 Q944.9 94.4 949.8 100" fill="none" stroke="#141414" stroke-width="2.0999999999999996" stroke-linecap="round"/>
+    <path d="M560 900 Q620 820 720 830 Q770 740 900 770 Q980 680 1120 740 Q1200 660 1320 720 Q1420 680 1480 750 Q1560 730 1600 770 V900 Z" fill="#ff7a5e"/>
+    <path d="M700 900 Q760 790 880 810 Q930 720 1060 750 Q1140 680 1260 740 Q1380 700 1440 780 Q1560 760 1600 810 V900 Z" fill="#ffffff"/>
+    <g data-part="cloud" transform="translate(1020 640) scale(0.8)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ffd2c8"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ffd2c8"/><circle cx="24" cy="-24" r="42" fill="#ffd2c8"/>
+  </g></svg>

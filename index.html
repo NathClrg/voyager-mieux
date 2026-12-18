@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voyager mieux, pas moins — Tourisme &amp; climat</title>
+  <meta name="description" content="L'été de Léa, 22 ans : le trajet, les nuits, la destination. Le récit d'un voyage, de son empreinte carbone, et de la façon de la diviser par près de onze sans renoncer aux vacances.">
+  <meta name="theme-color" content="#2b44ff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Voyager mieux, pas moins">
+  <meta property="og:description" content="Suivez l'été de Léa, 22 ans : même soleil, même mer, près de 11 fois moins de CO₂.">
+  <meta property="og:image" content="https://nathclrg.github.io/SAE303/site/assets/images/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Léa, sac au dos, salue sous le titre « Voyager mieux, pas moins ».">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b44ff'/%3E%3Ccircle cx='16' cy='13' r='7' fill='%23ffd84d'/%3E%3Cpath d='M0 24 Q8 18 16 23 T32 22 V32 H0Z' fill='%237ee0b5'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/finish.css">
+
+  <!-- Préférence d'animation, avant l'affichage pour éviter un flash -->
+  <script src="js/core/motion-preference.js"></script>
+</head>
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<button type="button" class="motion-toggle" data-js="motion-toggle" aria-pressed="false">
+  <span class="motion-toggle__label">Animations</span>
+  <span class="motion-toggle__switch" aria-hidden="true"></span>
+</button>
+
+<main id="contenu" class="main" tabindex="-1">
+
+  <!-- ============ 0. Couverture : voici Léa ============ -->
+  <section class="slide slide--blue cover" id="lea" data-js="stop slide" data-stop="Voici Léa" aria-labelledby="titre-lea">
+    <div class="cover__scene" data-js="scene" aria-hidden="true"></div>
+    <div class="cover__text">
+      <p class="kicker" data-js="reveal"><span class="kicker__compass" data-js="lottie-compass" aria-hidden="true"></span>Tourisme &amp; climat</p>
+      <h1 class="cover__title" id="titre-lea" data-js="reveal">Voyager mieux,<br>pas moins.</h1>
+      <p class="story" data-js="reveal">Voici Léa, 22&nbsp;ans. Cet été, elle part en vacances, sans abîmer ce qu'elle part voir. Suivons-la.</p>
+    </div>
+    <div class="cover__lea" data-js="draw" data-draw="lea:wave"></div>
+    <a class="cover__cue" href="#total">Faites défiler <span class="cover__cue-arrow" aria-hidden="true">↓</span></a>
+  </section>
+
+  <!-- ============ 1. Elle n'est pas la seule : la foule ============ -->
+  <section class="slide slide--yellow slide--top slide--center" id="total" data-js="stop slide" data-stop="Le total" aria-labelledby="titre-total">
+    <div class="backdrop" data-js="draw" data-draw="crowd"></div>
+    <div class="spot spot--prop" style="--r: 9%; --b: 4%; --w: clamp(80px, 7vw, 120px)" data-js="draw" data-draw="lea:stand"></div>
+    <div class="slide__body">
+      <p class="story" data-js="reveal">Léa n'est pas la seule à partir.</p>
+      <h2 class="u-sr-only" id="titre-total">Le total</h2>
+      <div class="total">
+        <p class="figure" data-js="reveal"><span data-js="count" data-count="97">97</span>&nbsp;Mt</p>
+        <figure class="pie" data-js="reveal" style="--value: 11">
+          <div class="pie__disc" aria-hidden="true"></div>
+          <figcaption class="pie__caption"><span class="pie__label">11&nbsp;%</span> des émissions de la France.</figcaption>
+        </figure>
+      </div>
+      <p class="slide__text" data-js="reveal">de CO₂e&nbsp;: ce qu'émet le tourisme en France en un an.</p>
+    </div>
+    <p class="slide__source">ADEME, données 2022</p>
+  </section>
+
+  <!-- ============ 2. Le trajet : la course (scène GSAP épinglée, pilotée par le défilement) ============ -->
+  <section class="slide slide--black race" id="trajet" data-js="stop slide race" data-stop="Le trajet" aria-labelledby="titre-trajet">
+    <div class="race__head">
+      <p class="story" data-js="reveal">Léa a choisi la mer&nbsp;: Marseille. Reste à y aller.</p>
+      <h2 class="race__title" id="titre-trajet" data-js="reveal">Paris&nbsp;→ Marseille, 775&nbsp;km.</h2>
+      <p class="race__hint" data-js="race-hint" aria-hidden="true">Faites défiler&nbsp;: les trois partent en même temps.</p>
+    </div>
+
+    <figure class="race__field">
+      <div class="race__ends" aria-hidden="true"><span>Paris</span><span>Marseille</span></div>
+      <div class="lane lane--plane" data-js="lane" data-kg="96.9">
+        <p class="lane__name">En avion</p>
+        <div class="lane__track" aria-hidden="true"><span class="lane__trail" data-js="lane-trail"></span><span class="lane__vehicle" data-js="lane-vehicle draw" data-draw="plane"></span></div>
+        <p class="lane__value"><b data-js="lane-kg">97</b>&nbsp;kg</p>
+      </div>
+      <div class="lane lane--car" data-js="lane" data-kg="69">
+        <p class="lane__name">En voiture</p>
+        <div class="lane__track" aria-hidden="true"><span class="lane__trail" data-js="lane-trail"></span><span class="lane__vehicle" data-js="lane-vehicle draw" data-draw="car"></span></div>
+        <p class="lane__value"><b data-js="lane-kg">69</b>&nbsp;kg</p>
+      </div>
+      <div class="lane lane--train" data-js="lane" data-kg="2.7">
+        <p class="lane__name">En train</p>
+        <div class="lane__track" aria-hidden="true"><span class="lane__trail" data-js="lane-trail"></span><span class="lane__vehicle" data-js="lane-vehicle draw" data-draw="train"></span></div>
+        <p class="lane__value"><b data-js="lane-kg">2,7</b>&nbsp;kg</p>
+      </div>
+      <figcaption class="race__legend">CO₂e par personne pour un aller, même distance pour les trois (775&nbsp;km par la route). L'épaisseur de chaque traînée suit les émissions par kilomètre.</figcaption>
+    </figure>
+
+    <div class="race__outro" data-js="race-outro">
+      <p class="race__verdict">36&nbsp;fois moins en train. Léa monte à bord.</p>
+      <p class="slide__text">Et ce trajet pèse <b>69&nbsp;%</b> de l'empreinte du tourisme&nbsp;: bien plus que le lit, les repas ou les souvenirs.</p>
+      <figure class="split split--race">
+        <div class="split__bar split__bar--d3" data-js="breakdown"></div>
+        <figcaption class="split__legend"><span class="split__key split__key--red">Trajet 69&nbsp;%</span><span class="split__key split__key--yellow">Repas et achats ≈&nbsp;13&nbsp;%</span><span class="split__key split__key--pink">Hébergement ≈&nbsp;7&nbsp;%</span><span class="split__key split__key--grey">Autres ≈&nbsp;11&nbsp;%</span></figcaption>
+      </figure>
+    </div>
+    <p class="slide__source">SNCF Voyageurs, g CO₂e par passager.km&nbsp;: avion 125, voiture 89 (2,2 passagers), TGV 3,5 · ADEME 2022, parts « ≈ » calculées</p>
+  </section>
+  <!-- ============ 4. Et vous ? ============ -->
+  <section class="slide slide--blue" id="et-vous" data-js="stop slide" data-stop="Et vous ?" aria-labelledby="titre-et-vous">
+    <div class="slide__body">
+      <h2 class="slide__title" id="titre-et-vous" data-js="reveal">Et vous, vous partez où&nbsp;?</h2>
+      <p class="slide__hint" data-js="reveal">Choisissez une destination au départ de Paris&nbsp;:</p>
+      <ul class="chips" aria-label="Choisir une destination au départ de Paris" data-js="reveal">
+        <li><button type="button" class="chip" data-js="dest" data-km="225" aria-pressed="false"><span data-js="dest-name">Lille</span></button></li>
+        <li><button type="button" class="chip" data-js="dest" data-km="405" aria-pressed="false"><span data-js="dest-name">Saint-Malo</span></button></li>
+        <li><button type="button" class="chip" data-js="dest" data-km="545" aria-pressed="false"><span data-js="dest-name">Annecy</span></button></li>
+        <li><button type="button" class="chip" data-js="dest" data-km="585" aria-pressed="true"><span data-js="dest-name">Bordeaux</span></button></li>
+        <li><button type="button" class="chip" data-js="dest" data-km="775" aria-pressed="false"><span data-js="dest-name">Marseille</span></button></li>
+        <li><button type="button" class="chip" data-js="dest" data-km="930" aria-pressed="false"><span data-js="dest-name">Nice</span></button></li>
+      </ul>
+      <p class="u-sr-only" data-js="result-live" aria-live="polite"></p>
+      <div class="modes" data-js="reveal" aria-hidden="true">
+        <!-- graphique en barres dessiné par d3.js (js/modules/compare.js) -->
+        <svg class="modes__chart" data-js="compare-chart" focusable="false"></svg>
+        <div class="modes__names" data-js="compare-names">
+          <span class="mode__name"><span class="mode__icon" data-js="draw" data-draw="icon-train"></span>train</span>
+          <span class="mode__name"><span class="mode__icon" data-js="draw" data-draw="icon-car"></span>voiture</span>
+          <span class="mode__name"><span class="mode__icon" data-js="draw" data-draw="icon-plane"></span>avion</span>
+        </div>
+      </div>
+      <p class="slide__note">Paris → <span data-js="result-dest">Bordeaux</span>, <span data-js="result-km">585 km</span>, aller simple, par personne. Survolez ou touchez une barre pour voir le calcul.</p>
+    </div>
+    <p class="slide__source">Facteurs SNCF Voyageurs · distances routières approchées</p>
+  </section>
+
+  <!-- ============ 5. Dormir : la nuit en montagne ============ -->
+  <section class="slide slide--black slide--top" id="dormir" data-js="stop slide" data-stop="Dormir" aria-labelledby="titre-dormir">
+    <div class="backdrop" data-js="draw" data-draw="night"></div>
+    <div class="spot spot--prop" style="--r: 30%; --b: 9%; --w: clamp(80px, 7vw, 120px)" data-js="draw" data-draw="lea:stretch"></div>
+    <div class="spot" style="--r: 6%; --b: 9%; --w: min(34vw, 440px)" data-js="draw" data-draw="tent"></div>
+    <div class="slide__body slide__body--medium">
+      <p class="story" data-js="reveal">Le soir, Léa plante sa tente.</p>
+      <h2 class="slide__title" id="titre-dormir" data-js="reveal">Une semaine sous la tente pèse moins qu'un seul aller en avion.</h2>
+      <div class="card" data-js="reveal">
+        <div class="range range--nights">
+          <label class="range__label" for="nights-range">Durée du séjour&nbsp;: <b data-js="nights-count">7</b> nuits</label>
+          <!-- curseur natif (clavier, lecteurs d'écran) habillé en ciel de nuit : la lune glisse, une bulle la suit, un repère par nuit -->
+          <div class="range__field" data-js="nights-field" style="--pct: 0.3">
+            <span class="range__bubble" data-js="nights-bubble" aria-hidden="true">7 nuits</span>
+            <input class="range__input" id="nights-range" type="range" min="1" max="21" step="1" value="7" data-js="nights-range">
+            <div class="range__ticks" data-js="nights-ticks" aria-hidden="true"></div>
+          </div>
+        </div>
+        <!-- graphique en barres dessiné par d3.js (js/modules/nights.js) : l'aller en avion en ligne de repère -->
+        <svg class="viz viz--nights" data-js="nights-chart" aria-hidden="true" focusable="false"></svg>
+        <p class="card__note">Location ou hôtel, c'est presque pareil&nbsp;: c'est le camping qui change tout, près de 4&nbsp;fois moins par nuit.</p>
+      </div>
+      <p class="u-sr-only" data-js="nights-live" aria-live="polite"></p>
+    </div>
+    <p class="slide__source">ADEME / Nos Gestes Climat, par nuit · avion Paris → Marseille</p>
+  </section>
+
+  <!-- ============ 7. De loin : la plage ============ -->
+  <section class="slide slide--white" id="de-loin" data-js="stop slide" data-stop="De loin" aria-labelledby="titre-de-loin">
+    <div class="backdrop" data-js="draw" data-draw="beach"></div>
+    <div class="spot spot--prop" style="--l: 80%; --b: 7%; --w: clamp(80px, 7vw, 125px)" data-js="draw" data-draw="lea:selfie"></div>
+    <div class="slide__body slide__body--split">
+      <div>
+        <p class="story" data-js="reveal">À la plage, Léa croise des touristes venus de très loin.</p>
+        <h2 class="slide__title" id="titre-de-loin" data-js="reveal"><span class="mark">3&nbsp;%</span> des visiteurs, <span class="mark">20&nbsp;%</span> des émissions.</h2>
+        <p class="slide__text" data-js="reveal">Ceux qui viennent de hors d'Europe, en long-courrier.</p>
+      </div>
+      <figure class="flow" data-js="flow">
+        <!-- diagramme de flux dessiné par d3.js (js/modules/flow.js) -->
+        <svg class="flow__svg" data-js="flow-svg" viewBox="0 0 600 400" aria-hidden="true" focusable="false"></svg>
+        <figcaption class="flow__legend" aria-hidden="true">
+          <span class="flow__key"><i class="flow__swatch flow__swatch--far"></i>Venus de hors d'Europe</span>
+          <span class="flow__key"><i class="flow__swatch flow__swatch--near"></i>France et Europe</span>
+        </figcaption>
+        <figcaption class="u-sr-only">Les visiteurs venus de hors d'Europe représentent 3 % des visiteurs mais 20 % des émissions du tourisme en France.</figcaption>
+      </figure>
+    </div>
+    <p class="slide__source slide__source--top">Réseau Action Climat, 2026, d'après l'ADEME</p>
+  </section>
+
+  <!-- ============ 6. Partir mieux : la liste de Léa, cinq cartes distribuées par GSAP ============ -->
+  <section class="slide slide--yellow tips" id="partir-mieux" data-js="stop slide" data-stop="Partir mieux" aria-labelledby="titre-partir">
+    <div class="tips__head">
+      <p class="story" data-js="reveal">De retour chez elle, Léa prépare déjà l'été prochain.</p>
+      <h2 class="slide__title" id="titre-partir" data-js="reveal">Sa liste pour partir mieux.</h2>
+    </div>
+    <div class="spot spot--prop tips__lea" style="--r: 7%; --t: 7%; --w: clamp(70px, 6vw, 105px)" data-js="draw" data-draw="lea:walk"></div>
+    <ul class="tips__list" data-js="tips">
+      <li class="tip tip--pink" data-js="tip">
+        <div class="tip__art" data-js="draw" data-draw="lighthouse"></div>
+        <h3 class="tip__title"><span class="tip__check" data-js="tip-check" aria-hidden="true"></span>Plus près</h3>
+        <p class="tip__text">Le trajet pèse 69&nbsp;% de l'empreinte. Moins de kilomètres, c'est le plus gros gain.</p>
+      </li>
+      <li class="tip tip--mint" data-js="tip">
+        <div class="tip__art" data-js="draw" data-draw="ticket"></div>
+        <h3 class="tip__title"><span class="tip__check" data-js="tip-check" aria-hidden="true"></span>En train</h3>
+        <p class="tip__text">Paris&nbsp;→ Marseille&nbsp;: 2,7&nbsp;kg de CO₂e au lieu de 97 en avion.</p>
+      </li>
+      <li class="tip tip--white" data-js="tip">
+        <div class="tip__art" data-js="draw" data-draw="calendar"></div>
+        <h3 class="tip__title"><span class="tip__check" data-js="tip-check" aria-hidden="true"></span>Plus longtemps</h3>
+        <p class="tip__text">Un seul aller-retour pour trois semaines, plutôt que trois week-ends.</p>
+      </li>
+      <li class="tip tip--blue" data-js="tip">
+        <div class="tip__art" data-js="draw" data-draw="camera"></div>
+        <h3 class="tip__title"><span class="tip__check" data-js="tip-check" aria-hidden="true"></span>Hors saison</h3>
+        <p class="tip__text">Moins de foule, des prix plus doux, des lieux qui respirent.</p>
+      </li>
+      <li class="tip tip--red" data-js="tip">
+        <div class="tip__art" data-js="draw" data-draw="sign"></div>
+        <h3 class="tip__title"><span class="tip__check" data-js="tip-check" aria-hidden="true"></span>Ailleurs</h3>
+        <p class="tip__text">80&nbsp;% de l'activité touristique tient sur 20&nbsp;% du territoire. Le reste attend.</p>
+      </li>
+    </ul>
+    <p class="slide__source">ADEME 2022 · SNCF Voyageurs · Ministère de l'Économie, 2023 (80&nbsp;% / 20&nbsp;%)</p>
+  </section>
+  <!-- ============ 9. Le bilan : deux étés comparés, la prairie refleurit ============ -->
+  <section class="slide slide--mint slide--top slide--center bilan" id="bilan" data-js="stop slide" data-stop="Le bilan" aria-labelledby="titre-bilan">
+    <div class="backdrop" data-js="draw" data-draw="meadow"></div>
+    <div class="spot spot--prop" style="--l: 7%; --b: 12%; --w: clamp(80px, 7vw, 125px)" data-js="draw" data-draw="lea:eat"></div>
+    <div class="slide__body">
+      <p class="story" data-js="reveal">Le bilan de son été, face au même séjour en avion et à l'hôtel&nbsp;: même mer, même semaine.</p>
+      <h2 class="slide__title" id="titre-bilan" data-js="reveal">Près de <span class="mark">11&nbsp;fois</span> moins de CO₂.</h2>
+      <div class="bars bars--compact bars--duel" data-js="reveal" aria-hidden="true">
+        <!-- barres empilées dessinées par d3.js (js/modules/duel.js) -->
+        <svg class="viz viz--duel" data-js="duel-chart" focusable="false"></svg>
+      </div>
+      <p class="u-sr-only">Paris – Marseille aller et 7 nuits : en avion avec l'hôtel, 134 kg de CO₂e ; en train avec le camping, 12,5 kg. Soit 121 kg évités.</p>
+      <p class="slide__text" data-js="reveal">Le même soleil, la même mer&nbsp;: les vacances, elles, restent les mêmes.</p>
+    </div>
+    <p class="slide__source">Calcul : SNCF Voyageurs (avion 125 g, TGV 3,5 g par passager.km · 775 km, aller) + ADEME (hôtel 5,3 kg, camping 1,4 kg par nuit)</p>
+  </section>
+
+  <!-- ============ 10. Fin : face à l'horizon ============ -->
+  <section class="slide slide--blue slide--top slide--center ending" id="fin" data-js="stop slide" data-stop="Fin" aria-labelledby="titre-fin">
+    <div class="backdrop" data-js="draw" data-draw="ending"></div>
+    <div class="slide__body">
+      <h2 class="slide__title" id="titre-fin" data-js="reveal">L'été prochain, Léa repart. Encore mieux.</h2>
+      <p class="slide__text" data-js="reveal">Même soleil, même mer, près de 11&nbsp;fois moins de CO₂. Et vous&nbsp;? Comparez avant de réserver, avec le simulateur de l'ADEME.</p>
+      <a class="cta" data-js="reveal" href="https://impactco2.fr" target="_blank" rel="noopener">Comparer sur impactco2.fr <span aria-hidden="true">→</span><span class="u-sr-only"> (nouvel onglet)</span></a>
+    </div>
+    <div class="spot" style="--l: 22%; --b: 12%; --w: clamp(100px, 10vw, 170px)" data-js="draw" data-draw="lea:point"></div>
+  </section>
+
+  <!-- ============ 10. Sources ============ -->
+  <section class="slide slide--white sources" id="sources" data-js="stop slide" data-stop="Sources" aria-labelledby="titre-sources">
+    <div class="slide__body">
+      <h2 class="slide__title" id="titre-sources">Sources</h2>
+      <ul class="sources__list">
+        <li>ADEME, bilan des émissions de GES du secteur du tourisme en France, données 2022. Hébergement : 8,5 Mt. « Repas et achats » et « autres » sont calculés par différence.</li>
+        <li>Ministère de l'Économie, stratégie nationale de gestion des flux touristiques, 2023 (80 % de l'activité sur 20 % du territoire).</li>
+        <li>SNCF Voyageurs, comparateur carbone : TGV 3,5 · voiture 89 · avion 125 g CO₂e par passager.km. Les trois modes sont comparés sur la même distance routière approchée (775&nbsp;km pour Paris – Marseille)&nbsp;; l'avion vole en réalité environ 660&nbsp;km, soit 83&nbsp;kg au lieu de 97, toujours 30 fois le train.</li>
+        <li>ADEME (Agir pour la transition) et Nos Gestes Climat : camping 1,4 · location 5,2 · hôtel 5,3 kg CO₂e par nuit.</li>
+        <li>Insee / SDES, empreinte carbone de la consommation touristique, 2023 : 0,35 kg CO₂e par euro, + 75 % par rapport à la consommation moyenne.</li>
+        <li>Réseau Action Climat, « Trop de touristes ? », 2026, d'après des données ADEME (ONG : chiffre repris, non publié par l'ADEME).</li>
+        <li>Ministère chargé du Tourisme / Atout France, bilan de l'année touristique 2025 : 102 millions de visiteurs internationaux.</li>
+      </ul>
+      <p class="sources__credit">Conception, données et site : Nathan · illustrations : Louis. Léa est un personnage fictif. SAÉ 3.Crea.03 · BUT MMI · projet étudiant, non officiel (ni ADEME, ni SNCF).</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- Navigation : une pastille par étape ; la valise Lottie avance avec le défilement -->
+<nav class="rail" data-js="rail" aria-label="Étapes du voyage">
+  <div class="rail__track" aria-hidden="true"></div>
+  <ol class="rail__stops" data-js="rail-stops"></ol>
+  <div class="rail__walker" data-js="lottie-suitcase" aria-hidden="true"></div>
+</nav>
+
+<!-- Bibliothèques -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+
+<!-- Application (ordre : cœur → modules → démarrage). Fichiers chargés à la demande :
+     illustrations assets/illustrations/*.svg (exportées des .ai par VectorCraft),
+     animations assets/lottie/*.json (construites dans EffectCraft) -->
+<script src="js/core/app.js"></script>
+<script src="js/d3/chart-tip.js"></script>
+<script src="js/modules/motion-toggle.js"></script>
+<script src="js/modules/characters.js"></script>
+<script src="js/modules/slides.js"></script>
+<script src="js/p5/scene.js"></script>
+<script src="js/p5/crowd.js"></script>
+<script src="js/modules/pie.js"></script>
+<script src="js/modules/compare.js"></script>
+<script src="js/modules/nights.js"></script>
+<script src="js/modules/flow.js"></script>
+<script src="js/modules/breakdown.js"></script>
+<script src="js/modules/race.js"></script>
+<script src="js/modules/duel.js"></script>
+<script src="js/modules/tips.js"></script>
+<script src="js/modules/rail.js"></script>
+<script src="js/modules/paging.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

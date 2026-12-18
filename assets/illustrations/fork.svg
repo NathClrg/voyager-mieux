@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Export web de design/illustrations/decors/fork.ai -->
+<svg xmlns="http://www.w3.org/2000/svg" class="backdrop__svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <g data-part="cloud" transform="translate(1350 260) scale(0.5)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ff7a5e"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ff7a5e"/><circle cx="24" cy="-24" r="42" fill="#ff7a5e"/>
+  </g><g data-part="cloud" transform="translate(250 300) scale(0.45)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ff7a5e"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ff7a5e"/><circle cx="24" cy="-24" r="42" fill="#ff7a5e"/>
+  </g>
+    <path data-part="bird" d="M1276 380 Q1283 372 1290 380 Q1297 372 1304 380" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/><path data-part="bird" d="M1318.8 360 Q1324.4 353.6 1330 360 Q1335.6 353.6 1341.2 360" fill="none" stroke="#141414" stroke-width="2.4000000000000004" stroke-linecap="round"/>
+    <rect x="0" y="540" width="1600" height="70" fill="#2b44ff"/>
+    <rect data-part="wave" x="30" y="556" width="50" height="4" rx="2" fill="#ffffff"/><rect data-part="wave" x="140" y="570" width="50" height="4" rx="2" fill="#ffffff"/><rect data-part="wave" x="250" y="556" width="50" height="4" rx="2" fill="#ffffff"/><rect data-part="wave" x="360" y="570" width="50" height="4" rx="2" fill="#ffffff"/><rect data-part="wave" x="470" y="556" width="50" height="4" rx="2" fill="#ffffff"/>
+    <path d="M0 640 Q360 600 760 640 T1600 610 V900 H0 Z" fill="#ffd84d"/>
+    <path d="M1000 640 Q1240 420 1600 470 V640 Z" fill="#7ee0b5"/>
+    <rect x="1377" y="447" width="8" height="63" fill="#141414"/><circle cx="1381" cy="423.2" r="44.800000000000004" fill="#4cc795"/><rect x="1476" y="457.5" width="8" height="40.5" fill="#141414"/><circle cx="1480" cy="442.2" r="28.8" fill="#4cc795"/>
+    <g transform="translate(1260 520)"><path d="M0 0 L-40 0 L-40 -30 L0 -55 L40 -30 L40 0 Z" fill="#ffffff"/><rect x="-10" y="-22" width="20" height="22" fill="#2b44ff"/></g>
+    <circle cx="60" cy="610" r="9" fill="#141414"/><circle cx="86" cy="610" r="9" fill="#2b44ff"/><circle cx="112" cy="610" r="9" fill="#ffffff"/><circle cx="138" cy="610" r="9" fill="#ffb3c7"/><circle cx="164" cy="610" r="9" fill="#141414"/><circle cx="190" cy="610" r="9" fill="#2b44ff"/><circle cx="216" cy="610" r="9" fill="#ffffff"/><circle cx="242" cy="610" r="9" fill="#ffb3c7"/><circle cx="268" cy="610" r="9" fill="#141414"/><circle cx="294" cy="610" r="9" fill="#2b44ff"/><circle cx="320" cy="610" r="9" fill="#ffffff"/><circle cx="346" cy="610" r="9" fill="#ffb3c7"/><circle cx="372" cy="610" r="9" fill="#141414"/><circle cx="398" cy="610" r="9" fill="#2b44ff"/><circle cx="424" cy="610" r="9" fill="#ffffff"/><circle cx="450" cy="610" r="9" fill="#ffb3c7"/><circle cx="476" cy="610" r="9" fill="#141414"/><circle cx="72" cy="588" r="9" fill="#2b44ff"/><circle cx="98" cy="588" r="9" fill="#ffffff"/><circle cx="124" cy="588" r="9" fill="#ffb3c7"/><circle cx="150" cy="588" r="9" fill="#141414"/><circle cx="176" cy="588" r="9" fill="#2b44ff"/><circle cx="202" cy="588" r="9" fill="#ffffff"/><circle cx="228" cy="588" r="9" fill="#ffb3c7"/><circle cx="254" cy="588" r="9" fill="#141414"/><circle cx="280" cy="588" r="9" fill="#2b44ff"/><circle cx="306" cy="588" r="9" fill="#ffffff"/><circle cx="332" cy="588" r="9" fill="#ffb3c7"/><circle cx="358" cy="588" r="9" fill="#141414"/><circle cx="384" cy="588" r="9" fill="#2b44ff"/><circle cx="410" cy="588" r="9" fill="#ffffff"/><circle cx="436" cy="588" r="9" fill="#ffb3c7"/><circle cx="462" cy="588" r="9" fill="#141414"/><circle cx="488" cy="588" r="9" fill="#2b44ff"/>
+    <path d="M70 560 Q120 510 170 560 Z" fill="#2b44ff"/><rect x="117" y="556" width="6" height="40" fill="#141414"/><path d="M210 560 Q260 510 310 560 Z" fill="#ffffff"/><rect x="257" y="556" width="6" height="40" fill="#141414"/><path d="M350 560 Q400 510 450 560 Z" fill="#ffb3c7"/><rect x="397" y="556" width="6" height="40" fill="#141414"/>
+    <path d="M760 900 Q720 760 520 650 H600 Q780 740 840 900 Z" fill="#ffffff"/>
+    <path d="M860 900 Q920 760 1200 610 H1240 Q980 780 940 900 Z" fill="#ffffff"/>
+    <path d="M412 760 L416 748 L420 760 L424 744 L428 760 Z" fill="#f2c53d"/><path d="M1192 780 L1196 768 L1200 780 L1204 764 L1208 780 Z" fill="#f2c53d"/><path d="M1392 720 L1396 708 L1400 720 L1404 704 L1408 720 Z" fill="#f2c53d"/></svg>

@@ -1,0 +1,306 @@
+/* ==========================================================
+   Réglages propres à certaines diapositives
+   ========================================================== */
+
+/* ---------- Couverture : paysage p5.js + Léa ---------- */
+.cover { justify-content: flex-start; padding-top: clamp(4rem, 13vh, 9rem); overflow: hidden; }
+
+.cover__scene { position: absolute; right: 0; bottom: 0; left: 0; height: 44%; }
+.cover__scene canvas { display: block; }
+.cover__text { position: relative; z-index: 1; }
+
+.cover__title {
+  margin: 0 0 1.4rem;
+  font: 800 clamp(3.2rem, min(10vw, 14vh), 9rem)/0.9 var(--font);
+  font-stretch: 75%;
+  letter-spacing: -0.03em;
+}
+
+.cover__lea {
+  position: absolute;
+  right: 12vw;
+  bottom: 6vh;
+  z-index: 1;
+  width: clamp(120px, 16vw, 230px);
+}
+
+/* ---------- Fin ---------- */
+.ending a { font-weight: 800; }
+
+/* ---------- Sources ---------- */
+.sources__list { max-width: 75ch; margin: 0 0 2rem; padding-left: 1.1rem; font-size: 0.95rem; line-height: 1.6; }
+.sources__list li + li { margin-top: 0.5rem; }
+.sources__credit { font-size: 0.85rem; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 800px) {
+  .slide__body--split { grid-template-columns: minmax(0, 1fr); }
+  .bars__row { grid-template-columns: 1fr 4.2rem; }
+  .bars__track { grid-column: 1 / -1; grid-row: 2; }
+  .modes { gap: 0.8rem; }
+  .motion-toggle { top: auto; bottom: calc(var(--rail-height) + 0.6rem); }
+  .cover__lea { right: 6vw; }
+  .panel__art { position: static; width: min(80%, 420px); margin-top: 2.5rem; }
+  .panel__art--lea { width: 140px; }
+}
+
+@media (max-width: 800px) {
+  .pie { justify-items: start; text-align: left; margin-top: 2rem; }
+  .pie__disc { width: 180px; }
+}
+
+/* ---------- Responsive : décors et illustrations placées ---------- */
+@media (max-width: 800px) {
+  .spot { width: calc(var(--w) * 1.6); max-width: 46vw; }
+  .slide--right, .slide--center { align-items: flex-start; text-align: left; }
+  .slide--right .story, .slide--right .slide__text,
+  .slide--center .story, .slide--center .slide__text { margin-left: 0; }
+  .slide--right .panel__num, .slide--center .panel__num { margin-left: 0; }
+  .total { justify-content: flex-start; }
+  .slide--bottom { justify-content: flex-start; padding-top: 5rem; }
+  .slide__body--flip > :first-child { order: 0; }
+}
+
+/* téléphone : le décor devient une bande en bas, le texte garde le haut */
+@media (max-width: 800px) {
+  .backdrop { top: auto; height: 40svh; }
+  .slide:has(> .backdrop) { padding-bottom: 42svh; }
+  .slide__source--top { right: var(--space-page); }
+  .spot { top: auto !important; bottom: 4% !important; }
+  .slide--black .backdrop { height: 46svh; }
+}
+
+/* la ligne de récit de la couverture garde un fond plein au-dessus du paysage */
+.cover .story { width: fit-content; padding: 0.3em 0.65em 0.35em; margin-left: -0.45em; border-radius: 12px; color: var(--color-black); background: var(--color-white); border: 2.5px solid var(--color-black); box-shadow: 4px 4px 0 var(--bubble-shadow, var(--color-black)); }
+
+/* ---------- Téléphone : passe d'audit ---------- */
+@media (max-width: 800px) {
+  /* les sources suivent le texte au lieu de flotter en haut ou en bas */
+  .slide__source,
+  .slide__source--top {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    order: 10;
+    max-width: 100%;
+    margin-top: 1.6rem;
+    font-size: 0.8rem;
+  }
+  .slide .slide__body, .slide .panel__body, .slide .panel__word { order: 1; }
+
+  /* bouton Animations en haut à droite, hors des décors */
+  .motion-toggle { top: 0.6rem; bottom: auto; }
+
+  /* les écrans centrés le restent, les écrans alignés à droite passent à gauche */
+  .slide--center, .slide--center:has(> .backdrop) { align-items: center; text-align: center; }
+  .slide--center .story, .slide--center .slide__text, .slide--center .slide__title,
+  .slide--center:has(> .backdrop) .story, .slide--center:has(> .backdrop) .slide__text { margin-right: auto; margin-left: auto; }
+  .slide--center .panel__num { margin-right: auto; margin-left: auto; }
+  .slide--center .total { justify-content: center; }
+  .slide--right:has(> .backdrop) .story, .slide--right:has(> .backdrop) .slide__text { margin-right: 0; margin-left: -0.45em; }
+  .slide--right .bars { margin-left: 0; }
+
+  /* Léa garde une taille de personnage, pas d'affiche */
+  .spot:has(> .lea) { max-width: 30vw; }
+}
+@media (max-width: 800px) {
+  .slide--center .pie { justify-items: center; text-align: center; margin-top: 0; }
+  .total { flex-wrap: wrap; gap: 0.5rem 1.2rem; }
+}
+
+@media (max-width: 800px) {
+  .mode__name { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+  .mode__icon { width: 64px; padding: 0.25rem 0.4rem; }
+}
+
+/* sources : deux colonnes sur grand écran */
+@media (min-width: 1100px) {
+  .sources__list { max-width: none; columns: 2; column-gap: 4rem; }
+  .sources__list li { break-inside: avoid; }
+}
+
+/* ---------- Fin : appel à l'action ---------- */
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 52px;
+  margin-top: 1.6rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radius);
+  background: var(--color-yellow);
+  color: var(--color-black);
+  font: 800 1.15rem var(--font);
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+.cta:hover { transform: translateY(-2px); }
+.cta:focus-visible { outline: 3px solid var(--color-white); outline-offset: 4px; }
+html:not(.is-motion) .cta { transition: none; }
+
+/* ---------- Sources : plus lisibles ---------- */
+.sources .slide__title { margin-bottom: 1.5rem; }
+.sources__list { font-size: 1.02rem; line-height: 1.6; }
+.sources__list li::marker { color: var(--color-red); }
+.sources__credit { margin-top: 1rem; font-size: 0.95rem; font-weight: 600; }
+
+/* ==========================================================
+   La course : Paris → Marseille, trois voies (scène GSAP épinglée, js/modules/race.js)
+   Chaque voie porte --p (0 → 1) : avancée du véhicule et longueur de sa traînée.
+   Épaisseur de la traînée ∝ g CO₂e par km (125 / 89 / 3,5) → surface ∝ total.
+   Sans animation, --p vaut 1 : la course est déjà finie, tout est lisible.
+   ========================================================== */
+.race { --lane-cols: clamp(6.5rem, 10vw, 9rem) minmax(0, 1fr) clamp(5.5rem, 9vw, 8rem); justify-content: flex-start; gap: clamp(1rem, 3vh, 2.2rem); padding-top: clamp(3rem, 8vh, 6rem); }
+.race__head { max-width: 1200px; }
+.race__title { margin: 0; font: 800 clamp(2.2rem, min(6vw, 9vh), 5.6rem)/0.95 var(--font); font-stretch: 78%; letter-spacing: -0.02em; }
+.race__hint { margin: 0.8rem 0 0; color: #bdbdbd; font-size: 0.95rem; }
+
+.race__field { margin: 0; max-width: 1240px; }
+.race__ends { display: grid; grid-template-columns: var(--lane-cols); gap: 0 1.2rem; margin-bottom: 0.3rem; font-weight: 800; font-size: 0.95rem; }
+.race__ends span { grid-row: 1; grid-column: 2; }
+.race__ends span:last-child { justify-self: end; }
+
+.lane { --p: 1; --t: 1; display: grid; grid-template-columns: var(--lane-cols); gap: 0 1.2rem; align-items: center; height: clamp(54px, 10.5vh, 96px); }
+.lane__name { margin: 0; font-weight: 700; font-size: clamp(0.95rem, 1.2vw, 1.15rem); }
+.lane__track { position: relative; height: 100%; }
+.lane__track::before { content: ""; position: absolute; top: 50%; left: 0; right: 0; border-top: 2px dashed #3d3d3d; }
+.lane__trail {
+  position: absolute; top: 50%; left: 0; width: 100%;
+  height: var(--thick); border-radius: 999px; background: var(--lane);
+  transform: translateY(-50%) scaleX(var(--t)); transform-origin: 0 50%;
+}
+.lane__vehicle {
+  position: absolute; top: 50%; left: calc(var(--p) * 100%);
+  height: var(--size); transform: translate(calc(var(--p) * -100%), -50%);
+}
+.lane__vehicle svg { display: block; width: auto; height: 100%; }
+.lane__value { margin: 0; color: var(--lane); text-align: right; font: 800 clamp(1.8rem, min(4vw, 7vh), 3.6rem)/1 var(--font); font-stretch: 75%; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lane__value b { font-weight: 800; }
+.lane--plane { --lane: var(--color-red); --thick: 28px; --size: clamp(34px, 6vh, 56px); }
+.lane--car { --lane: var(--color-yellow); --thick: 19.9px; --size: clamp(30px, 5vh, 46px); }
+.lane--train { --lane: var(--color-mint); --thick: 1px; --size: clamp(24px, 4.2vh, 38px); }
+.race__legend { margin-top: 0.6rem; color: #bdbdbd; font-size: 0.88rem; max-width: 70ch; }
+
+.race__outro { max-width: 900px; }
+.race__verdict { margin: 0 0 0.4rem; color: var(--color-mint); font: 800 clamp(1.6rem, min(3.4vw, 5.4vh), 3rem)/1 var(--font); font-stretch: 80%; }
+.race__outro .slide__text { margin: 0; }
+.split--race { margin-top: 1.1rem; }
+.split--race .split__bar { height: clamp(22px, 3.6vh, 36px); }
+
+@media screen and (max-width: 47.99em) {
+  .race { --lane-cols: 1fr auto; }
+  .race__ends { display: none; }
+  .lane { grid-template-rows: auto 44px; height: auto; margin-bottom: 0.8rem; }
+  .lane__track { grid-column: 1 / -1; grid-row: 2; }
+  .lane__value { grid-row: 1; grid-column: 2; font-size: 1.6rem; }
+  .lane--plane { --thick: 18px; --size: 30px; } .lane--car { --thick: 12.8px; --size: 26px; } .lane--train { --size: 22px; }
+}
+
+/* ==========================================================
+   Partir mieux : la liste de Léa en cinq cartes postales (js/modules/tips.js les distribue)
+   ========================================================== */
+.tips { justify-content: flex-start; gap: clamp(1.2rem, 4vh, 2.6rem); padding-top: clamp(3rem, 9vh, 6.5rem); }
+.tips__head .slide__title { margin-bottom: 0; }
+.tips__list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(0.8rem, 1.6vw, 1.5rem); max-width: 1320px; margin: 0; padding: 0; list-style: none; }
+.tip {
+  display: flex; flex-direction: column; gap: 0.6rem;
+  padding: 1rem 1.05rem 1.2rem;
+  color: var(--color-black); background: var(--card);
+  border: 3px solid var(--color-black); border-radius: 18px;
+  box-shadow: 6px 6px 0 var(--bubble-shadow, var(--color-black));
+  rotate: var(--tilt);
+}
+.tip:nth-child(1) { --tilt: -2.4deg; } .tip:nth-child(2) { --tilt: 1.6deg; } .tip:nth-child(3) { --tilt: -1deg; } .tip:nth-child(4) { --tilt: 2.2deg; } .tip:nth-child(5) { --tilt: -1.6deg; }
+.tip--pink { --card: var(--color-pink); } .tip--mint { --card: var(--color-mint); } .tip--white { --card: var(--color-white); }
+.tip--blue { --card: var(--color-blue); color: var(--color-white); } .tip--red { --card: var(--color-red); }
+.tip__art { display: grid; place-items: center; height: clamp(84px, 15vh, 140px); }
+.tip__art { overflow: hidden; }
+.tip__art svg { display: block; width: 100%; height: 100%; }
+.tip__title { display: flex; align-items: center; gap: 0.55rem; margin: 0.2rem 0 0; font: 800 clamp(1.3rem, 1.8vw, 1.75rem)/1 var(--font); font-stretch: 80%; }
+.tip__check { flex: none; position: relative; width: 1.25em; height: 1.25em; border: 3px solid currentColor; border-radius: 50%; }
+.tip__check::after { content: ""; position: absolute; left: 30%; top: 10%; width: 30%; height: 55%; border: solid currentColor; border-width: 0 4px 4px 0; rotate: 42deg; scale: var(--tick, 1); }
+.tip__text { margin: 0; font-size: clamp(0.92rem, 1vw, 1.02rem); line-height: 1.35; }
+
+@media screen and (max-width: 60em) {
+  .tips__list { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: min(74%, 290px); overflow-x: auto; scroll-snap-type: x mandatory; padding: 0.4rem 0.6rem 1.2rem; margin: 0 calc(var(--space-page) * -1); padding-inline: var(--space-page); }
+  .tip { scroll-snap-align: start; }
+}
+/* animations actives : en fin de course, le verdict prend la place du titre (la scène épinglée tient dans l'écran) */
+.is-motion .race__outro { position: absolute; top: clamp(3rem, 8vh, 6rem); left: var(--space-page); right: var(--space-page); }
+.is-motion .race__outro { max-width: none; }
+.is-motion .race__outro .slide__text { max-width: 62ch; font-size: clamp(0.95rem, 1.15vw, 1.15rem); }
+.is-motion .race__verdict { font-size: clamp(1.4rem, min(3vw, 4.6vh), 2.6rem); }
+.is-motion .split--race { max-width: 900px; margin-top: 0.7rem; }
+.is-motion .split--race .split__bar { height: clamp(14px, 2.4vh, 24px); }
+.is-motion .split--race .split__legend { margin-top: 0.45rem; font-size: 0.85rem; }
+
+/* ==========================================================
+   Allègement : moins d'éléments dans les décors, une ombre pleine sous ce qui reste
+   (copie de l'état précédent : branche refonte-12h-copie-avant-allegement)
+   ========================================================== */
+/* ombre portée des décors : même langage que les bulles et les cartes */
+.backdrop svg > :is(path, g, circle[data-part="sun"]),
+.spot > svg, .cover__lea > svg,
+.spot > .draw-lottie, .cover__lea > .draw-lottie {
+  filter: drop-shadow(6px 7px 0 rgb(20 20 20 / 0.35));
+}
+.backdrop svg > path[fill="none"] { filter: none; }
+
+/* Le total : plus d'arcades, d'horloge, de panneau ni de carrelage ; une foule deux fois moins dense */
+.backdrop[data-draw="crowd"] svg > :is(path, rect, g:not([data-part])) { display: none; }
+.backdrop[data-draw="crowd"] svg > g[data-part="person"]:nth-of-type(even) { display: none; }
+
+/* La nuit : un ciel moins chargé */
+.backdrop[data-draw="night"] svg > circle[opacity] { display: none; }
+.backdrop[data-draw="night"] svg > path[stroke="#ffffff"] { display: none; }
+
+/* La plage : deux parasols au lieu de quatre */
+.backdrop[data-draw="beach"] svg > :is(rect[x="517"], rect[x="540"], path[d^="M450 806"], rect[x="1327"], rect[x="1350"], path[d^="M1260 806"]) { display: none; }
+
+/* Le pré et la fin : pas de clôture, pas d'oiseaux, une plante sur deux */
+.backdrop :is([data-part="bird"]) { display: none; }
+.backdrop[data-draw="ending"] svg > g[data-part="grow"]:nth-of-type(even) { display: none; }
+
+
+/* ombres : seulement sous les objets posés (soleil, nuages, arbres, parasols, gens, tente…),
+   jamais sous le sol, la mer ou les collines qui touchent les bords */
+.backdrop svg > :is(path[d$="H0 Z"], path[d$="V900 H0 Z"], [width="1600"]) { filter: none; }
+.backdrop svg > rect:not([width="1600"]):not([data-part="wave"]) { filter: drop-shadow(6px 7px 0 rgb(20 20 20 / 0.35)); }
+
+/* De loin : le contenu tient au-dessus de la plage, parasol bleu → menthe (il disparaissait dans la mer) */
+#de-loin { padding-bottom: clamp(7rem, 22vh, 12rem); }
+#de-loin .flow__svg { max-height: min(360px, 40vh); }
+.backdrop[data-draw="beach"] svg > path[d^="M910 806"] { fill: var(--color-mint); }
+/* pas de nuage qui traverse le titre du bilan */
+.backdrop[data-draw="meadow"] svg > [data-part="cloud"] { display: none; }
+.backdrop svg > [data-part="grow"] { filter: none; }
+/* Fin : pas de train posé sur la colline */
+.backdrop[data-draw="ending"] svg > g[transform^="translate(1210 602)"] { display: none; }
+
+/* ==========================================================
+   Format mobile (≤ 47.99em ≈ 767 px)
+   ========================================================== */
+@media screen and (max-width: 47.99em) {
+  /* La course : la scène remplit l'écran, voies plus hautes, véhicules plus grands */
+  .race { justify-content: center; gap: 1.4rem; }
+  .race__title { font-size: clamp(2rem, 9vw, 2.6rem); }
+  .lane { grid-template-rows: auto 60px; margin-bottom: 1.1rem; }
+  .lane__name { font-size: 1.05rem; }
+  .lane__value { font-size: 1.9rem; }
+  .lane--plane { --size: 40px; } .lane--car { --size: 34px; } .lane--train { --size: 30px; }
+  .race__legend { font-size: 0.85rem; }
+  .is-motion .race__outro { top: 4.2rem; }
+
+  /* La liste : cinq cartes empilées, illustration à gauche, tout visible sans glisser */
+  .tips { justify-content: center; gap: 1.2rem; }
+  .tips__list { grid-auto-flow: row; grid-template-columns: 1fr; grid-auto-columns: auto; overflow: visible; scroll-snap-type: none; gap: 0.8rem; margin: 0; padding: 0; }
+  .tip { display: grid; grid-template-columns: 70px 1fr; grid-template-rows: auto auto; column-gap: 0.8rem; row-gap: 0.2rem; padding: 0.7rem 0.9rem; border-width: 2.5px; border-radius: 14px; box-shadow: 4px 4px 0 var(--color-black); rotate: calc(var(--tilt) * 0.4); }
+  .tip__art { grid-row: 1 / span 2; height: 64px; }
+  .tip__title { margin: 0; font-size: 1.2rem; }
+  .tip__text { font-size: 0.88rem; line-height: 1.3; }
+
+  /* De loin : graphique plus bas pour laisser voir la plage */
+  #de-loin .flow__svg { max-height: 30vh; }
+}

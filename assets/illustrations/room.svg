@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Export web de design/illustrations/decors/room.ai -->
+<svg xmlns="http://www.w3.org/2000/svg" class="backdrop__svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <rect x="90" y="0" width="20" height="780" fill="#ffe27a"/><rect x="290" y="0" width="20" height="780" fill="#ffe27a"/><rect x="490" y="0" width="20" height="780" fill="#ffe27a"/><rect x="690" y="0" width="20" height="780" fill="#ffe27a"/><rect x="890" y="0" width="20" height="780" fill="#ffe27a"/><rect x="1090" y="0" width="20" height="780" fill="#ffe27a"/><rect x="1290" y="0" width="20" height="780" fill="#ffe27a"/><rect x="1490" y="0" width="20" height="780" fill="#ffe27a"/><rect x="1690" y="0" width="20" height="780" fill="#ffe27a"/>
+    <path d="M940 120 Q1150 190 1360 120" fill="none" stroke="#141414" stroke-width="3"/>
+    <circle cx="970" cy="136" r="9" fill="#ff4b2b"/><circle cx="1030" cy="154" r="9" fill="#7ee0b5"/><circle cx="1090" cy="167.1769145362398" r="9" fill="#2b44ff"/><circle cx="1150" cy="172" r="9" fill="#ffb3c7"/><circle cx="1210" cy="167.1769145362398" r="9" fill="#ff4b2b"/><circle cx="1270" cy="154" r="9" fill="#7ee0b5"/><circle cx="1330" cy="136" r="9" fill="#2b44ff"/>
+    <rect x="0" y="790" width="1600" height="110" fill="#ffb3c7"/>
+    <rect x="0" y="780" width="1600" height="12" fill="#ffffff"/>
+    <ellipse cx="760" cy="850" rx="300" ry="34" fill="#ffc9d7"/>
+    <rect x="980" y="170" width="360" height="380" rx="16" fill="#141414"/>
+    <rect x="1000" y="190" width="320" height="340" rx="6" fill="#2b44ff"/>
+    <circle cx="1240" cy="290" r="44" fill="#ffd84d"/>
+    <g data-part="cloud" transform="translate(1080 260) scale(0.35)">
+    <rect x="-90" y="-10" width="180" height="40" rx="20" fill="#ffffff"/>
+    <circle cx="-30" cy="-12" r="34" fill="#ffffff"/><circle cx="24" cy="-24" r="42" fill="#ffffff"/>
+  </g>
+    <path d="M1000 470 Q1100 400 1200 450 T1320 430 V530 H1000 Z" fill="#7ee0b5"/>
+    <rect x="1156" y="190" width="8" height="340" fill="#141414"/>
+    <rect x="970" y="550" width="380" height="16" rx="4" fill="#ffffff"/>
+    <rect x="960" y="170" width="40" height="420" rx="10" fill="#ff4b2b"/><rect x="1320" y="170" width="40" height="420" rx="10" fill="#ff4b2b"/>
+    <g transform="translate(1390 200) scale(0.8) translate(-720 -230)">
+      <rect x="720" y="230" width="200" height="250" fill="#ffffff"/>
+      <path d="M760 280 Q800 260 830 300 T880 330 Q870 400 830 420 Q780 440 760 400 Z" fill="#7ee0b5"/>
+      <path d="M790 300 C820 340 800 380 850 400" fill="none" stroke="#ff4b2b" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+      <circle cx="790" cy="300" r="8" fill="#ff4b2b"/><circle cx="850" cy="400" r="8" fill="#2b44ff"/>
+      <circle cx="820" cy="236" r="7" fill="#ff4b2b"/>
+    </g>
+    <rect x="1390" y="620" width="170" height="12" rx="6" fill="#141414"/>
+    <path d="M1420 620 L1414 580 H1466 L1460 620 Z" fill="#ff4b2b"/>
+    <path d="M1440 580 Q1410 530 1430 500 Q1450 540 1440 580 Q1470 520 1500 520 Q1480 560 1440 580 Z" fill="#4cc795"/>
+    <rect x="1500" y="580" width="40" height="40" rx="6" fill="#2b44ff"/>
+    <rect x="60" y="620" width="40" height="190" rx="10" fill="#2b44ff"/>
+    <rect x="60" y="690" width="460" height="100" rx="18" fill="#ffffff"/>
+    <rect x="200" y="690" width="30" height="100" fill="#7ee0b5"/><rect x="270" y="690" width="30" height="100" fill="#7ee0b5"/><rect x="340" y="690" width="30" height="100" fill="#7ee0b5"/><rect x="410" y="690" width="30" height="100" fill="#7ee0b5"/>
+    <rect x="110" y="656" width="110" height="44" rx="20" fill="#ffb3c7"/>
+    <rect x="80" y="790" width="16" height="30" fill="#141414"/><rect x="490" y="790" width="16" height="30" fill="#141414"/>
+    <g transform="translate(1110 812)">
+      <rect x="-24" y="-176" width="48" height="12" rx="6" fill="none" stroke="#141414" stroke-width="8"/>
+      <rect x="-70" y="-160" width="140" height="150" rx="18" fill="#ffd84d"/>
+      <rect x="-70" y="-160" width="24" height="150" rx="10" fill="#ff4b2b"/>
+      <rect x="-46" y="-96" width="116" height="10" fill="#141414"/>
+      <rect x="10" y="-140" width="40" height="30" rx="6" fill="#ffb3c7"/><circle cx="-10" cy="-50" r="14" fill="#7ee0b5"/>
+      <circle cx="-44" cy="-4" r="9" fill="#141414"/><circle cx="44" cy="-4" r="9" fill="#141414"/>
+    </g></svg>

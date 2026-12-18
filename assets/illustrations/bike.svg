@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SAÉ 3.03 · bike · exporté de dossier/elements-graphiques.ai (Louis) par VectorCraft, tools/export-ai.ps1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-4 -4 238 178.65" role="img" aria-hidden="true">
+  <g>
+    <g data-part="object">
+      <circle cx="43" cy="127.654" r="43" fill="#201c31"/>
+      <circle cx="43" cy="127.654" r="35" fill="#fffeff"/>
+      <circle cx="43" cy="127.654" r="31" fill="#7fe0b9"/>
+      <circle cx="43" cy="127.654" r="6" fill="#201c31"/>
+      <circle cx="185" cy="127.654" r="43" fill="#201c31"/>
+      <circle cx="185" cy="127.654" r="35" fill="#fffeff"/>
+      <circle cx="185" cy="127.654" r="31" fill="#7fe0b9"/>
+      <circle cx="185" cy="127.654" r="6" fill="#201c31"/>
+      <path d="M43 127.654 L78 73.654 L160 73.654 L101 127.654 L43 127.654 M101 127.654 L70 49.654 M185 127.654 L151 42.654 C149 34.654 151.667 30.654 159 30.654 L172 30.654" fill="none" stroke="#344bff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M54 43.654 L87 43.654 C89.761 43.654 92 45.893 92 48.654 L92 49.654 C92 52.416 89.761 54.654 87 54.654 L54 54.654 C51.239 54.654 49 52.416 49 49.654 L49 48.654 C49 45.893 51.239 43.654 54 43.654 Z" fill="#201c31"/>
+      <path d="M165 25.654 L175 25.654 C177.761 25.654 180 27.893 180 30.654 L180 30.654 C180 33.416 177.761 35.654 175 35.654 L165 35.654 C162.239 35.654 160 33.416 160 30.654 L160 30.654 C160 27.893 162.239 25.654 165 25.654 Z" fill="#201c31"/>
+      <circle cx="101" cy="127.654" r="13" fill="#201c31"/>
+      <line x1="101" y1="127.654" x2="112" y2="140.654" fill="none" stroke="#fffeff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M109 137.654 L120 137.654 C121.657 137.654 123 138.997 123 140.654 L123 140.654 C123 142.311 121.657 143.654 120 143.654 L109 143.654 C107.343 143.654 106 142.311 106 140.654 L106 140.654 C106 138.997 107.343 137.654 109 137.654 Z" fill="#201c31"/>
+      <path d="M192 64.654 L201 21.654 M191 63.654 L182 34.654 M193 59.654 L214 36.654" fill="none" stroke="#219e78" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M195 48.654 C205 45.988 211 46.988 213 51.654 C205 56.988 199 55.988 195 48.654 M187 47.654 C174.333 47.654 168.667 43.321 170 34.654 C179.333 34.654 185 38.988 187 47.654" fill="#219e78"/>
+      <circle cx="188" cy="24.654" r="6" fill="#ffacbe"/>
+      <circle cx="183.161" cy="31.312" r="6" fill="#ffacbe"/>
+      <circle cx="175.334" cy="28.765" r="6" fill="#ffacbe"/>
+      <circle cx="175.341" cy="20.534" r="6" fill="#ffacbe"/>
+      <circle cx="183.173" cy="18" r="6" fill="#ffacbe"/>
+      <circle cx="181" cy="24.654" r="5" fill="#ffd451"/>
+      <circle cx="210" cy="12.654" r="6" fill="#ff502f"/>
+      <circle cx="205.161" cy="19.312" r="6" fill="#ff502f"/>
+      <circle cx="197.334" cy="16.765" r="6" fill="#ff502f"/>
+      <circle cx="197.341" cy="8.534" r="6" fill="#ff502f"/>
+      <circle cx="205.173" cy="6" r="6" fill="#ff502f"/>
+      <circle cx="203" cy="12.654" r="5" fill="#ffd451"/>
+      <circle cx="224" cy="34.654" r="6" fill="#fffeff"/>
+      <circle cx="219.161" cy="41.312" r="6" fill="#fffeff"/>
+      <circle cx="211.334" cy="38.765" r="6" fill="#fffeff"/>
+      <circle cx="211.341" cy="30.534" r="6" fill="#fffeff"/>
+      <circle cx="219.173" cy="28" r="6" fill="#fffeff"/>
+      <circle cx="217" cy="34.654" r="5" fill="#ffd451"/>
+      <path d="M164 57.654 L223 57.654 L216 83.654 C215.333 86.988 213 88.654 209 88.654 L178 88.654 C174.667 88.654 172.667 86.988 172 83.654 Z" fill="#ffd451"/>
+      <path d="M166 53.654 L221 53.654 C223.209 53.654 225 55.445 225 57.654 L225 58.654 C225 60.863 223.209 62.654 221 62.654 L166 62.654 C163.791 62.654 162 60.863 162 58.654 L162 57.654 C162 55.445 163.791 53.654 166 53.654 Z" fill="#ff502f"/>
+      <path d="M179.5 71.654 L208.5 71.654 C209.881 71.654 211 72.774 211 74.154 L211 74.154 C211 75.535 209.881 76.654 208.5 76.654 L179.5 76.654 C178.119 76.654 177 75.535 177 74.154 L177 74.154 C177 72.774 178.119 71.654 179.5 71.654 Z" fill="#f3ad28"/>
+    </g>
+  </g>
+</svg>
