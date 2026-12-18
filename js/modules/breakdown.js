@@ -16,8 +16,8 @@ App.register("breakdown", () => {
   const PARTS = [
     { label: "Trajet", value: 69, color: "var(--color-red)", ink: "#141414" },
     { label: "Repas et achats", value: 13, color: "var(--color-yellow)", ink: "#141414" },
-    { label: "Hébergement", value: 7, color: "var(--color-pink)", ink: "#141414" },
-    { label: "Autres", value: 11, color: "#d9d9d9", ink: "#141414" },
+    { label: "Hébergement", value: 9, color: "var(--color-pink)", ink: "#141414" },
+    { label: "Autres", value: 9, color: "#d9d9d9", ink: "#141414" },
   ];
   let start = 0;
   PARTS.forEach((p) => { p.start = start; start += p.value; });
